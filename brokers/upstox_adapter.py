@@ -1,16 +1,5 @@
-"""Upstox API v2/v3 modular adapter (read-only / paper-only by default).
 
-Verified official endpoints:
-- OAuth dialog:   https://api.upstox.com/v2/login/authorization/dialog
-- OAuth token:    https://api.upstox.com/v2/login/authorization/token
-- Historical V3:  https://api.upstox.com/v3/historical-candle/{instrument_key}/{unit}/{interval}/{to_date}/{from_date}
-- Market quotes:  https://api.upstox.com/v2/market-quote/quotes
-- Order details:  https://api.upstox.com/v2/order/details
-- Holdings:       https://api.upstox.com/v2/portfolio/long-term-holdings
-
-Secrets are loaded strictly from environment variables. Real-money order placement
-is disabled by default and requires explicit user opt-in outside this module.
-"""
+"""Upstox API adapter: real read-only market data and paper-trading support."""
 from __future__ import annotations
 
 import os
@@ -19,12 +8,14 @@ from datetime import datetime, timezone
 from typing import Any
 from urllib.parse import quote, urlencode
 
+import requests
+
 from .base import BrokerAdapter
 
 AUTH_DIALOG_URL = "https://api.upstox.com/v2/login/authorization/dialog"
 TOKEN_URL = "https://api.upstox.com/v2/login/authorization/token"
 HISTORICAL_V3_BASE = "https://api.upstox.com/v3/historical-candle"
-MARKET_QUOTE_URL = "https://api.upstox.com/v2/market-quote/quotes"
+MARKET_QUOTE_URL = "https://api.upstox.com/v3/market-quote/quotes"
 ORDER_DETAILS_URL = "https://api.upstox.com/v2/order/details"
 HOLDINGS_URL = "https://api.upstox.com/v2/portfolio/long-term-holdings"
 
@@ -45,38 +36,50 @@ class UpstoxConfig:
         return cls(
             api_key=os.getenv("UPSTOX_API_KEY", ""),
             api_secret=os.getenv("UPSTOX_API_SECRET", ""),
-            redirect_uri=os.getenv("UPSTOX_REDIRECT_URI", "http://127.0.0.1:8000/upstox/callback"),
+            redirect_uri=os.getenv(
+                "UPSTOX_REDIRECT_URI",
+                "http://127.0.0.1:8000/upstox/callback",
+            ),
             access_token=os.getenv("UPSTOX_ACCESS_TOKEN", ""),
             token_expires_at=os.getenv("UPSTOX_TOKEN_EXPIRES_AT"),
-            live_trading_enabled=os.getenv("UPSTOX_LIVE_TRADING_ENABLED", "false").lower() == "true",
+            live_trading_enabled=False,
         )
 
 
 class UpstoxAdapter(BrokerAdapter):
-    """Modular Upstox REST adapter with offline/request-spec mode for safe testing."""
+    """Read-only Upstox HTTP adapter. Live orders remain blocked."""
 
     name = "upstox"
 
     def __init__(self, config: UpstoxConfig | None = None):
         self.config = config or UpstoxConfig.from_env()
+        self.timeout = (5, 30)
+        self.session = requests.Session()
         self.rate_limits = {
-            "historical_v3": {"per_second": 50, "per_minute": 500, "per_30_min": 2000}
+            "historical_v3": {
+                "per_second": 50,
+                "per_minute": 500,
+                "per_30_min": 2000,
+            }
         }
 
     def is_token_expired(self, now: datetime | None = None) -> bool:
         if not self.config.access_token:
             return True
+
         if not self.config.token_expires_at:
             return False
-        ref = now or datetime.now(timezone.utc)
-        exp = datetime.fromisoformat(self.config.token_expires_at)
-        if exp.tzinfo is None:
-            exp = exp.replace(tzinfo=timezone.utc)
-        return ref >= exp
+
+        expiry = datetime.fromisoformat(self.config.token_expires_at)
+        if expiry.tzinfo is None:
+            expiry = expiry.replace(tzinfo=timezone.utc)
+
+        return (now or datetime.now(timezone.utc)) >= expiry
 
     def get_authorization_url(self, state: str = "nse_paper_auth") -> str:
         if not self.config.api_key:
-            raise ValueError("UPSTOX_API_KEY is required to build the authorization URL.")
+            raise ValueError("UPSTOX_API_KEY is required.")
+
         params = {
             "response_type": "code",
             "client_id": self.config.api_key,
@@ -86,11 +89,11 @@ class UpstoxAdapter(BrokerAdapter):
         return f"{AUTH_DIALOG_URL}?{urlencode(params)}"
 
     def build_token_exchange_request(self, auth_code: str) -> dict[str, Any]:
-        """Return the exact HTTP request spec for exchanging an OAuth auth code for a token."""
         if not auth_code:
-            raise ValueError("auth_code is required")
+            raise ValueError("auth_code is required.")
         if not self.config.api_key or not self.config.api_secret:
-            raise ValueError("UPSTOX_API_KEY and UPSTOX_API_SECRET are required")
+            raise ValueError("Upstox API key and secret are required.")
+
         return {
             "method": "POST",
             "url": TOKEN_URL,
@@ -110,58 +113,91 @@ class UpstoxAdapter(BrokerAdapter):
     def _auth_headers(self) -> dict[str, str]:
         if not self.config.access_token:
             raise ValueError("UPSTOX_ACCESS_TOKEN is not configured.")
+
+        if self.is_token_expired():
+            raise ValueError("Upstox access token has expired.")
+
         return {
             "Accept": "application/json",
             "Authorization": f"Bearer {self.config.access_token}",
         }
 
-    def get_historical_candles(
-        self, instrument_key: str, unit: str, interval: int, to_date: str, from_date: str
-    ) -> dict[str, Any]:
-        if unit not in VALID_V3_UNITS:
-            raise ValueError(f"Invalid unit '{unit}'. Valid: {sorted(VALID_V3_UNITS)}")
-        if interval <= 0:
-            raise ValueError("interval must be positive")
-        encoded_key = quote(instrument_key, safe="")
-        url = f"{HISTORICAL_V3_BASE}/{encoded_key}/{unit}/{interval}/{to_date}/{from_date}"
-        return {
-            "method": "GET",
-            "url": url,
-            "headers": {"Accept": "application/json", "Authorization": "Bearer <REDACTED>" if not self.config.access_token else f"Bearer {self.config.access_token}"},
-            "data_source": "upstox_v3_request_spec",
-            "paper_only": not self.config.live_trading_enabled,
-        }
+    def _get(self, url: str, params: dict | None = None) -> dict[str, Any]:
+        response = self.session.get(
+            url,
+            headers=self._auth_headers(),
+            params=params,
+            timeout=self.timeout,
+        )
 
-    def get_market_quotes(self, instrument_keys: list[str]) -> dict[str, Any]:
+        if not response.ok:
+            raise RuntimeError(
+                f"Upstox API request failed with HTTP {response.status_code}."
+            )
+
+        try:
+            payload = response.json()
+        except ValueError as exc:
+            raise RuntimeError("Upstox returned invalid JSON.") from exc
+
+        if not isinstance(payload, dict):
+            raise RuntimeError("Unexpected Upstox response format.")
+
+        if payload.get("status") == "error":
+            raise RuntimeError("Upstox reported an API error.")
+
+        return payload
+
+    def get_historical_candles(
+        self,
+        instrument_key: str,
+        unit: str,
+        interval: int,
+        to_date: str,
+        from_date: str,
+    ) -> dict[str, Any]:
+        if not instrument_key:
+            raise ValueError("instrument_key is required.")
+        if unit not in VALID_V3_UNITS:
+            raise ValueError(f"Invalid unit: {unit}")
+        if interval <= 0:
+            raise ValueError("interval must be positive.")
+
+        encoded_key = quote(instrument_key, safe="")
+        url = (
+            f"{HISTORICAL_V3_BASE}/{encoded_key}/"
+            f"{unit}/{interval}/{to_date}/{from_date}"
+        )
+
+        return self._get(url)
+
+    def get_market_quotes(
+        self, instrument_keys: list[str]
+    ) -> dict[str, Any]:
         if not instrument_keys:
-            raise ValueError("instrument_keys cannot be empty")
-        return {
-            "method": "GET",
-            "url": f"{MARKET_QUOTE_URL}?{urlencode({'instrument_key': ','.join(instrument_keys)})}",
-            "headers": self._auth_headers() if self.config.access_token else {"Accept": "application/json"},
-            "data_source": "upstox_v2_request_spec",
-        }
+            raise ValueError("instrument_keys cannot be empty.")
+        if len(instrument_keys) > 500:
+            raise ValueError("Maximum 500 instrument keys per request.")
+
+        return self._get(
+            MARKET_QUOTE_URL,
+            params={"instrument_key": ",".join(instrument_keys)},
+        )
 
     def get_order_status(self, order_id: str) -> dict[str, Any]:
         if not order_id:
-            raise ValueError("order_id is required")
-        return {
-            "method": "GET",
-            "url": f"{ORDER_DETAILS_URL}?{urlencode({'order_id': order_id})}",
-            "headers": self._auth_headers() if self.config.access_token else {"Accept": "application/json"},
-            "read_only": True,
-        }
+            raise ValueError("order_id is required.")
+
+        return self._get(
+            ORDER_DETAILS_URL,
+            params={"order_id": order_id},
+        )
 
     def get_portfolio_holdings(self) -> dict[str, Any]:
-        return {
-            "method": "GET",
-            "url": HOLDINGS_URL,
-            "headers": self._auth_headers() if self.config.access_token else {"Accept": "application/json"},
-            "read_only": True,
-        }
+        return self._get(HOLDINGS_URL)
 
     def place_order_guard(self, *_args: Any, **_kwargs: Any) -> None:
-        """Explicit safety guard blocking live order placement by default."""
         raise RuntimeError(
-            "Safety block: live order execution is disabled. Keep PAPER_ONLY mode active."
+            "Safety block: real-money order placement is disabled. "
+            "Paper trading only."
         )
