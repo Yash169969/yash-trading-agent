@@ -1,0 +1,21 @@
+{
+  "name": "Price Action",
+  "version": 1,
+  "topics": [
+    "market_structure",
+    "support_resistance",
+    "breakout",
+    "retest",
+    "rejection",
+    "pullback",
+    "range_expansion",
+    "failed_breakout"
+  ],
+  "rules": [
+    "Mark levels using prior completed data",
+    "Prefer zones over false precision",
+    "Confirm breakouts with close and participation",
+    "Define invalidation before entry",
+    "Avoid hindsight labeling"
+  ]
+}

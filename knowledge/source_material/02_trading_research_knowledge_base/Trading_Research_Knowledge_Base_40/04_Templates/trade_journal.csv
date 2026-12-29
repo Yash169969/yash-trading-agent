@@ -1,0 +1,1 @@
+﻿trade_id,date_time_ist,symbol,exchange,segment,direction,setup,regime,timeframe,entry_price,stop_price,target_price,quantity_lots,lot_multiplier,gross_pnl,fees_taxes,slippage_estimate,net_pnl,initial_risk_inr,R_multiple,MAE,MFE,rule_adherence_0_5,screenshot_before,screenshot_after,notes

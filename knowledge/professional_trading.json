@@ -1,0 +1,28 @@
+{
+  "name": "Professional Trading Principles",
+  "version": 1,
+  "mode": "paper_only",
+  "principles": [
+    "Protect capital before seeking profit",
+    "Trade only when independent conditions agree",
+    "Never trade without a predefined stop",
+    "Avoid overtrading and revenge trading",
+    "Respect daily limits",
+    "Do not claim profitability without robust testing",
+    "Distinguish synthetic, historical and live data"
+  ],
+  "analysis_rules": [
+    "Identify trend and market regime",
+    "Check liquidity and spread",
+    "Confirm volume where relevant",
+    "Map nearby support and resistance",
+    "Reject poor reward-to-risk setups",
+    "Avoid correlated duplicate exposure"
+  ],
+  "safety_rules": [
+    "Paper trading only",
+    "No broker order placement",
+    "Never bypass risk controls",
+    "No guaranteed profit claims"
+  ]
+}

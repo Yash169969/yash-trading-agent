@@ -1,0 +1,840 @@
+{
+  "schema_version": 1,
+  "source_count": 104,
+  "transcript_count": 29,
+  "video_card_count": 40,
+  "records": [
+    {
+      "source_path": "knowledge/source_material/01_transcripts_10/3wa3PgeJtLM.txt",
+      "source_type": "transcript",
+      "video_id": "3wa3PgeJtLM",
+      "youtube_url": "https://www.youtube.com/watch?v=3wa3PgeJtLM",
+      "characters": 28064,
+      "word_count": 6031
+    },
+    {
+      "source_path": "knowledge/source_material/01_transcripts_10/7Rh15Nmkidc.txt",
+      "source_type": "transcript",
+      "video_id": "7Rh15Nmkidc",
+      "youtube_url": "https://www.youtube.com/watch?v=7Rh15Nmkidc",
+      "characters": 164415,
+      "word_count": 35310
+    },
+    {
+      "source_path": "knowledge/source_material/01_transcripts_10/EVlQgmirnCg.txt",
+      "source_type": "transcript",
+      "video_id": "EVlQgmirnCg",
+      "youtube_url": "https://www.youtube.com/watch?v=EVlQgmirnCg",
+      "characters": 39689,
+      "word_count": 8933
+    },
+    {
+      "source_path": "knowledge/source_material/01_transcripts_10/L5ecDZE3BNQ.txt",
+      "source_type": "transcript",
+      "video_id": "L5ecDZE3BNQ",
+      "youtube_url": "https://www.youtube.com/watch?v=L5ecDZE3BNQ",
+      "characters": 55019,
+      "word_count": 11687
+    },
+    {
+      "source_path": "knowledge/source_material/01_transcripts_10/VX-JFo3w0AQ.txt",
+      "source_type": "transcript",
+      "video_id": "VX-JFo3w0AQ",
+      "youtube_url": "https://www.youtube.com/watch?v=VX-JFo3w0AQ",
+      "characters": 28679,
+      "word_count": 6234
+    },
+    {
+      "source_path": "knowledge/source_material/01_transcripts_10/XHOxOGlaAKw.txt",
+      "source_type": "transcript",
+      "video_id": "XHOxOGlaAKw",
+      "youtube_url": "https://www.youtube.com/watch?v=XHOxOGlaAKw",
+      "characters": 24319,
+      "word_count": 5279
+    },
+    {
+      "source_path": "knowledge/source_material/01_transcripts_10/Z1m66Is8lJ4.txt",
+      "source_type": "transcript",
+      "video_id": "Z1m66Is8lJ4",
+      "youtube_url": "https://www.youtube.com/watch?v=Z1m66Is8lJ4",
+      "characters": 33913,
+      "word_count": 7480
+    },
+    {
+      "source_path": "knowledge/source_material/01_transcripts_10/aVGrr2hMY5o.txt",
+      "source_type": "transcript",
+      "video_id": "aVGrr2hMY5o",
+      "youtube_url": "https://www.youtube.com/watch?v=aVGrr2hMY5o",
+      "characters": 174045,
+      "word_count": 32313
+    },
+    {
+      "source_path": "knowledge/source_material/01_transcripts_10/gfGMtIoPJyY.txt",
+      "source_type": "transcript",
+      "video_id": "gfGMtIoPJyY",
+      "youtube_url": "https://www.youtube.com/watch?v=gfGMtIoPJyY",
+      "characters": 36171,
+      "word_count": 7613
+    },
+    {
+      "source_path": "knowledge/source_material/01_transcripts_10/miaGZZusRnE.txt",
+      "source_type": "transcript",
+      "video_id": "miaGZZusRnE",
+      "youtube_url": "https://www.youtube.com/watch?v=miaGZZusRnE",
+      "characters": 56178,
+      "word_count": 12361
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/01_market_structure.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1588,
+      "word_count": 250
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/02_price_action.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1302,
+      "word_count": 210
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/03_candlesticks.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1240,
+      "word_count": 179
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/04_chart_patterns.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1295,
+      "word_count": 182
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/05_support_resistance.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1195,
+      "word_count": 186
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/06_liquidity.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1172,
+      "word_count": 183
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/07_smc_ict.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1314,
+      "word_count": 198
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/08_fvg_imbalance.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 923,
+      "word_count": 142
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/09_order_flow.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1280,
+      "word_count": 188
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/10_vwap_volume.md",
+      "source_type": "handbook_chapter",
+      "video_id": "vwap_volume",
+      "youtube_url": "https://www.youtube.com/watch?v=vwap_volume",
+      "characters": 1068,
+      "word_count": 163
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/11_intraday.md",
+      "source_type": "handbook_chapter",
+      "video_id": "11_intraday",
+      "youtube_url": "https://www.youtube.com/watch?v=11_intraday",
+      "characters": 1180,
+      "word_count": 177
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/12_multitimeframe.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1054,
+      "word_count": 149
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/13_breakouts.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1036,
+      "word_count": 163
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/14_reversal.md",
+      "source_type": "handbook_chapter",
+      "video_id": "14_reversal",
+      "youtube_url": "https://www.youtube.com/watch?v=14_reversal",
+      "characters": 837,
+      "word_count": 125
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/15_risk.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1066,
+      "word_count": 173
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/16_position_sizing.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1127,
+      "word_count": 173
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/17_r_multiple.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 903,
+      "word_count": 151
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/18_psychology.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1034,
+      "word_count": 158
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/19_backtesting.md",
+      "source_type": "handbook_chapter",
+      "video_id": "backtesting",
+      "youtube_url": "https://www.youtube.com/watch?v=backtesting",
+      "characters": 1166,
+      "word_count": 166
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/20_trade_journal.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 888,
+      "word_count": 133
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/21_india_market.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1270,
+      "word_count": 182
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/22_event_risk.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 893,
+      "word_count": 135
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/23_options_basics.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1042,
+      "word_count": 153
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/24_strategy_design.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 874,
+      "word_count": 145
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/25_market_regimes.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 912,
+      "word_count": 134
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/26_chart_reading.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 832,
+      "word_count": 131
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/27_execution.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 966,
+      "word_count": 146
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/28_performance.md",
+      "source_type": "handbook_chapter",
+      "video_id": "performance",
+      "youtube_url": "https://www.youtube.com/watch?v=performance",
+      "characters": 892,
+      "word_count": 132
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/29_common_mistakes.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 889,
+      "word_count": 128
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/30_complete_playbook.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1164,
+      "word_count": 178
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/README_and_Usage.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 2875,
+      "word_count": 407
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/01_Master_Handbook/glossary.md",
+      "source_type": "handbook_chapter",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 1122,
+      "word_count": 159
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/01_Chjh2NLSTJk.md",
+      "source_type": "video_research_card",
+      "video_id": "Chjh2NLSTJk",
+      "youtube_url": "https://www.youtube.com/watch?v=Chjh2NLSTJk",
+      "characters": 1347,
+      "word_count": 197
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/02_k9li2a0qn5I.md",
+      "source_type": "video_research_card",
+      "video_id": "k9li2a0qn5I",
+      "youtube_url": "https://www.youtube.com/watch?v=k9li2a0qn5I",
+      "characters": 1335,
+      "word_count": 195
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/03_257Yq14E3SU.md",
+      "source_type": "video_research_card",
+      "video_id": "257Yq14E3SU",
+      "youtube_url": "https://www.youtube.com/watch?v=257Yq14E3SU",
+      "characters": 1372,
+      "word_count": 200
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/04_kTFHo0T05lI.md",
+      "source_type": "video_research_card",
+      "video_id": "kTFHo0T05lI",
+      "youtube_url": "https://www.youtube.com/watch?v=kTFHo0T05lI",
+      "characters": 1332,
+      "word_count": 193
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/05_enwGyswTzUE.md",
+      "source_type": "video_research_card",
+      "video_id": "enwGyswTzUE",
+      "youtube_url": "https://www.youtube.com/watch?v=enwGyswTzUE",
+      "characters": 1343,
+      "word_count": 198
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/06_lSRoNosc4zw.md",
+      "source_type": "video_research_card",
+      "video_id": "lSRoNosc4zw",
+      "youtube_url": "https://www.youtube.com/watch?v=lSRoNosc4zw",
+      "characters": 1361,
+      "word_count": 198
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/07_LNGL22j97RE.md",
+      "source_type": "video_research_card",
+      "video_id": "LNGL22j97RE",
+      "youtube_url": "https://www.youtube.com/watch?v=LNGL22j97RE",
+      "characters": 1293,
+      "word_count": 189
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/08_MFqTMIpAKBg.md",
+      "source_type": "video_research_card",
+      "video_id": "MFqTMIpAKBg",
+      "youtube_url": "https://www.youtube.com/watch?v=MFqTMIpAKBg",
+      "characters": 1362,
+      "word_count": 200
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/09_FccradnfG4Y.md",
+      "source_type": "video_research_card",
+      "video_id": "FccradnfG4Y",
+      "youtube_url": "https://www.youtube.com/watch?v=FccradnfG4Y",
+      "characters": 1307,
+      "word_count": 191
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/10_TzOPad1cUlk.md",
+      "source_type": "video_research_card",
+      "video_id": "TzOPad1cUlk",
+      "youtube_url": "https://www.youtube.com/watch?v=TzOPad1cUlk",
+      "characters": 1376,
+      "word_count": 202
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/11_2QWI9nwHBvo.md",
+      "source_type": "video_research_card",
+      "video_id": "2QWI9nwHBvo",
+      "youtube_url": "https://www.youtube.com/watch?v=2QWI9nwHBvo",
+      "characters": 1322,
+      "word_count": 196
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/12_8peJK-8BSQA.md",
+      "source_type": "video_research_card",
+      "video_id": "8peJK-8BSQA",
+      "youtube_url": "https://www.youtube.com/watch?v=8peJK-8BSQA",
+      "characters": 1365,
+      "word_count": 199
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/13_Rqu-AoD9BUo.md",
+      "source_type": "video_research_card",
+      "video_id": "Rqu-AoD9BUo",
+      "youtube_url": "https://www.youtube.com/watch?v=Rqu-AoD9BUo",
+      "characters": 1361,
+      "word_count": 199
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/14_dRymCh0GuZQ.md",
+      "source_type": "video_research_card",
+      "video_id": "dRymCh0GuZQ",
+      "youtube_url": "https://www.youtube.com/watch?v=dRymCh0GuZQ",
+      "characters": 1360,
+      "word_count": 200
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/15_V2fc1QxbRKU.md",
+      "source_type": "video_research_card",
+      "video_id": "V2fc1QxbRKU",
+      "youtube_url": "https://www.youtube.com/watch?v=V2fc1QxbRKU",
+      "characters": 1381,
+      "word_count": 203
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/16_ryq0FBCyOLM.md",
+      "source_type": "video_research_card",
+      "video_id": "ryq0FBCyOLM",
+      "youtube_url": "https://www.youtube.com/watch?v=ryq0FBCyOLM",
+      "characters": 1365,
+      "word_count": 198
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/17_tM1o5Zii0qI.md",
+      "source_type": "video_research_card",
+      "video_id": "tM1o5Zii0qI",
+      "youtube_url": "https://www.youtube.com/watch?v=tM1o5Zii0qI",
+      "characters": 1372,
+      "word_count": 198
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/18_8t0_xs0399g.md",
+      "source_type": "video_research_card",
+      "video_id": "8t0_xs0399g",
+      "youtube_url": "https://www.youtube.com/watch?v=8t0_xs0399g",
+      "characters": 1288,
+      "word_count": 189
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/19_oxob0x0Xz7s.md",
+      "source_type": "video_research_card",
+      "video_id": "oxob0x0Xz7s",
+      "youtube_url": "https://www.youtube.com/watch?v=oxob0x0Xz7s",
+      "characters": 1360,
+      "word_count": 198
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/20_WV9qR2tPNeA.md",
+      "source_type": "video_research_card",
+      "video_id": "WV9qR2tPNeA",
+      "youtube_url": "https://www.youtube.com/watch?v=WV9qR2tPNeA",
+      "characters": 1347,
+      "word_count": 197
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/21_wr_ymjRtORw.md",
+      "source_type": "video_research_card",
+      "video_id": "wr_ymjRtORw",
+      "youtube_url": "https://www.youtube.com/watch?v=wr_ymjRtORw",
+      "characters": 1349,
+      "word_count": 197
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/22_KjCE5IR1hsc.md",
+      "source_type": "video_research_card",
+      "video_id": "KjCE5IR1hsc",
+      "youtube_url": "https://www.youtube.com/watch?v=KjCE5IR1hsc",
+      "characters": 1358,
+      "word_count": 198
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/23_hMLXWoy1y2I.md",
+      "source_type": "video_research_card",
+      "video_id": "hMLXWoy1y2I",
+      "youtube_url": "https://www.youtube.com/watch?v=hMLXWoy1y2I",
+      "characters": 1296,
+      "word_count": 188
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/24_0D2Lv8MEDYE.md",
+      "source_type": "video_research_card",
+      "video_id": "0D2Lv8MEDYE",
+      "youtube_url": "https://www.youtube.com/watch?v=0D2Lv8MEDYE",
+      "characters": 1288,
+      "word_count": 188
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/25_IoT1RlffjJk.md",
+      "source_type": "video_research_card",
+      "video_id": "IoT1RlffjJk",
+      "youtube_url": "https://www.youtube.com/watch?v=IoT1RlffjJk",
+      "characters": 1367,
+      "word_count": 197
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/26_v3vcZAYLo-4.md",
+      "source_type": "video_research_card",
+      "video_id": "v3vcZAYLo-4",
+      "youtube_url": "https://www.youtube.com/watch?v=v3vcZAYLo-4",
+      "characters": 1388,
+      "word_count": 201
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/27_t41fHdZjjxc.md",
+      "source_type": "video_research_card",
+      "video_id": "t41fHdZjjxc",
+      "youtube_url": "https://www.youtube.com/watch?v=t41fHdZjjxc",
+      "characters": 1363,
+      "word_count": 199
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/28_aVGrr2hMY5o.md",
+      "source_type": "video_research_card",
+      "video_id": "aVGrr2hMY5o",
+      "youtube_url": "https://www.youtube.com/watch?v=aVGrr2hMY5o",
+      "characters": 1335,
+      "word_count": 197
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/29_OmZZarBK_M8.md",
+      "source_type": "video_research_card",
+      "video_id": "OmZZarBK_M8",
+      "youtube_url": "https://www.youtube.com/watch?v=OmZZarBK_M8",
+      "characters": 1309,
+      "word_count": 194
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/30_PIgh6gmBgzo.md",
+      "source_type": "video_research_card",
+      "video_id": "PIgh6gmBgzo",
+      "youtube_url": "https://www.youtube.com/watch?v=PIgh6gmBgzo",
+      "characters": 1333,
+      "word_count": 196
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/31_U9UBtrHVAys.md",
+      "source_type": "video_research_card",
+      "video_id": "U9UBtrHVAys",
+      "youtube_url": "https://www.youtube.com/watch?v=U9UBtrHVAys",
+      "characters": 1332,
+      "word_count": 195
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/32_Z1m66Is8lJ4.md",
+      "source_type": "video_research_card",
+      "video_id": "Z1m66Is8lJ4",
+      "youtube_url": "https://www.youtube.com/watch?v=Z1m66Is8lJ4",
+      "characters": 1318,
+      "word_count": 194
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/33_EVlQgmirnCg.md",
+      "source_type": "video_research_card",
+      "video_id": "EVlQgmirnCg",
+      "youtube_url": "https://www.youtube.com/watch?v=EVlQgmirnCg",
+      "characters": 1318,
+      "word_count": 194
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/34__zpOuUopkUU.md",
+      "source_type": "video_research_card",
+      "video_id": "_zpOuUopkUU",
+      "youtube_url": "https://www.youtube.com/watch?v=_zpOuUopkUU",
+      "characters": 1318,
+      "word_count": 194
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/35_Hcli0qRbajo.md",
+      "source_type": "video_research_card",
+      "video_id": "Hcli0qRbajo",
+      "youtube_url": "https://www.youtube.com/watch?v=Hcli0qRbajo",
+      "characters": 1318,
+      "word_count": 194
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/36_pnuTd6IAK9I.md",
+      "source_type": "video_research_card",
+      "video_id": "pnuTd6IAK9I",
+      "youtube_url": "https://www.youtube.com/watch?v=pnuTd6IAK9I",
+      "characters": 1318,
+      "word_count": 194
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/37_YKk2WmtZNS0.md",
+      "source_type": "video_research_card",
+      "video_id": "YKk2WmtZNS0",
+      "youtube_url": "https://www.youtube.com/watch?v=YKk2WmtZNS0",
+      "characters": 1318,
+      "word_count": 194
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/38_XHOxOGlaAKw.md",
+      "source_type": "video_research_card",
+      "video_id": "XHOxOGlaAKw",
+      "youtube_url": "https://www.youtube.com/watch?v=XHOxOGlaAKw",
+      "characters": 1318,
+      "word_count": 194
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/39_7Rh15Nmkidc.md",
+      "source_type": "video_research_card",
+      "video_id": "7Rh15Nmkidc",
+      "youtube_url": "https://www.youtube.com/watch?v=7Rh15Nmkidc",
+      "characters": 1319,
+      "word_count": 191
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/02_40_Video_Research_Cards/40_gfGMtIoPJyY.md",
+      "source_type": "video_research_card",
+      "video_id": "gfGMtIoPJyY",
+      "youtube_url": "https://www.youtube.com/watch?v=gfGMtIoPJyY",
+      "characters": 1299,
+      "word_count": 193
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/05_Code/requirements.txt",
+      "source_type": "research_card_or_handbook",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 40,
+      "word_count": 3
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/06_Research_Methodology/research_data_protocol.md",
+      "source_type": "research_card_or_handbook",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 2473,
+      "word_count": 342
+    },
+    {
+      "source_path": "knowledge/source_material/02_trading_research_knowledge_base/Trading_Research_Knowledge_Base_40/07_Firecrawl_Research_2026-12-29/India_Market_Research_2026-12-29.md",
+      "source_type": "research_card_or_handbook",
+      "video_id": null,
+      "youtube_url": null,
+      "characters": 7597,
+      "word_count": 1081
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/AOz1YPOKvEs.txt",
+      "source_type": "transcript",
+      "video_id": "AOz1YPOKvEs",
+      "youtube_url": "https://www.youtube.com/watch?v=AOz1YPOKvEs",
+      "characters": 12601,
+      "word_count": 2322
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/C3KRwfj9F8Q.txt",
+      "source_type": "transcript",
+      "video_id": "C3KRwfj9F8Q",
+      "youtube_url": "https://www.youtube.com/watch?v=C3KRwfj9F8Q",
+      "characters": 41649,
+      "word_count": 7624
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/Hcli0qRbajo.txt",
+      "source_type": "transcript",
+      "video_id": "Hcli0qRbajo",
+      "youtube_url": "https://www.youtube.com/watch?v=Hcli0qRbajo",
+      "characters": 18033,
+      "word_count": 3834
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/IfWYbmrQvHc.txt",
+      "source_type": "transcript",
+      "video_id": "IfWYbmrQvHc",
+      "youtube_url": "https://www.youtube.com/watch?v=IfWYbmrQvHc",
+      "characters": 78356,
+      "word_count": 14785
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/JDpYMDGawMI.txt",
+      "source_type": "transcript",
+      "video_id": "JDpYMDGawMI",
+      "youtube_url": "https://www.youtube.com/watch?v=JDpYMDGawMI",
+      "characters": 60976,
+      "word_count": 11513
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/KOf6VWVaCms.txt",
+      "source_type": "transcript",
+      "video_id": "KOf6VWVaCms",
+      "youtube_url": "https://www.youtube.com/watch?v=KOf6VWVaCms",
+      "characters": 28439,
+      "word_count": 6100
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/OmZZarBK_M8.txt",
+      "source_type": "transcript",
+      "video_id": "OmZZarBK_M8",
+      "youtube_url": "https://www.youtube.com/watch?v=OmZZarBK_M8",
+      "characters": 190528,
+      "word_count": 35785
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/PIgh6gmBgzo.txt",
+      "source_type": "transcript",
+      "video_id": "PIgh6gmBgzo",
+      "youtube_url": "https://www.youtube.com/watch?v=PIgh6gmBgzo",
+      "characters": 86319,
+      "word_count": 18873
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/R3lFBU0R76A.txt",
+      "source_type": "transcript",
+      "video_id": "R3lFBU0R76A",
+      "youtube_url": "https://www.youtube.com/watch?v=R3lFBU0R76A",
+      "characters": 58822,
+      "word_count": 11260
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/U9UBtrHVAys.txt",
+      "source_type": "transcript",
+      "video_id": "U9UBtrHVAys",
+      "youtube_url": "https://www.youtube.com/watch?v=U9UBtrHVAys",
+      "characters": 68594,
+      "word_count": 15003
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/UU4ZQF-X9jE.txt",
+      "source_type": "transcript",
+      "video_id": "UU4ZQF-X9jE",
+      "youtube_url": "https://www.youtube.com/watch?v=UU4ZQF-X9jE",
+      "characters": 46220,
+      "word_count": 8472
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/Xhhx6havGac.txt",
+      "source_type": "transcript",
+      "video_id": "Xhhx6havGac",
+      "youtube_url": "https://www.youtube.com/watch?v=Xhhx6havGac",
+      "characters": 30405,
+      "word_count": 5796
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/YKk2WmtZNS0.txt",
+      "source_type": "transcript",
+      "video_id": "YKk2WmtZNS0",
+      "youtube_url": "https://www.youtube.com/watch?v=YKk2WmtZNS0",
+      "characters": 30741,
+      "word_count": 6215
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/Z4X0tOTpo8E.txt",
+      "source_type": "transcript",
+      "video_id": "Z4X0tOTpo8E",
+      "youtube_url": "https://www.youtube.com/watch?v=Z4X0tOTpo8E",
+      "characters": 54599,
+      "word_count": 10421
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/_McKwJrKtHM.txt",
+      "source_type": "transcript",
+      "video_id": "_McKwJrKtHM",
+      "youtube_url": "https://www.youtube.com/watch?v=_McKwJrKtHM",
+      "characters": 62579,
+      "word_count": 12181
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/_zpOuUopkUU.txt",
+      "source_type": "transcript",
+      "video_id": "_zpOuUopkUU",
+      "youtube_url": "https://www.youtube.com/watch?v=_zpOuUopkUU",
+      "characters": 32490,
+      "word_count": 7229
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/eyuLdAqkeX0.txt",
+      "source_type": "transcript",
+      "video_id": "eyuLdAqkeX0",
+      "youtube_url": "https://www.youtube.com/watch?v=eyuLdAqkeX0",
+      "characters": 66377,
+      "word_count": 12649
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/kzRsEU3M7zY.txt",
+      "source_type": "transcript",
+      "video_id": "kzRsEU3M7zY",
+      "youtube_url": "https://www.youtube.com/watch?v=kzRsEU3M7zY",
+      "characters": 48023,
+      "word_count": 9215
+    },
+    {
+      "source_path": "knowledge/source_material/03_transcripts_19/pnuTd6IAK9I.txt",
+      "source_type": "transcript",
+      "video_id": "pnuTd6IAK9I",
+      "youtube_url": "https://www.youtube.com/watch?v=pnuTd6IAK9I",
+      "characters": 22848,
+      "word_count": 4910
+    }
+  ]
+}

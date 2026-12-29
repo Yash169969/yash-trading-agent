@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "domain": "chart_pattern",
+  "rules": [
+    {
+      "id": "CHART_PATTERN-001",
+      "domain": "chart_pattern",
+      "name": "Double-top neckline break",
+      "observation": "Evaluate double-top neckline break using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-002",
+      "domain": "chart_pattern",
+      "name": "Double-bottom neckline break",
+      "observation": "Evaluate double-bottom neckline break using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-003",
+      "domain": "chart_pattern",
+      "name": "Head-and-shoulders neckline",
+      "observation": "Evaluate head-and-shoulders neckline using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-004",
+      "domain": "chart_pattern",
+      "name": "Inverse head-and-shoulders neckline",
+      "observation": "Evaluate inverse head-and-shoulders neckline using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-005",
+      "domain": "chart_pattern",
+      "name": "Ascending-triangle breakout",
+      "observation": "Evaluate ascending-triangle breakout using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-006",
+      "domain": "chart_pattern",
+      "name": "Descending-triangle breakdown",
+      "observation": "Evaluate descending-triangle breakdown using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-007",
+      "domain": "chart_pattern",
+      "name": "Symmetrical-triangle resolution",
+      "observation": "Evaluate symmetrical-triangle resolution using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-008",
+      "domain": "chart_pattern",
+      "name": "Bull-flag continuation",
+      "observation": "Evaluate bull-flag continuation using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-009",
+      "domain": "chart_pattern",
+      "name": "Bear-flag continuation",
+      "observation": "Evaluate bear-flag continuation using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-010",
+      "domain": "chart_pattern",
+      "name": "Rectangle range breakout",
+      "observation": "Evaluate rectangle range breakout using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-011",
+      "domain": "chart_pattern",
+      "name": "Rising-wedge breakdown risk",
+      "observation": "Evaluate rising-wedge breakdown risk using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-012",
+      "domain": "chart_pattern",
+      "name": "Falling-wedge breakout risk",
+      "observation": "Evaluate falling-wedge breakout risk using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-013",
+      "domain": "chart_pattern",
+      "name": "Cup-and-handle breakout",
+      "observation": "Evaluate cup-and-handle breakout using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-014",
+      "domain": "chart_pattern",
+      "name": "Rounded-bottom transition",
+      "observation": "Evaluate rounded-bottom transition using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-015",
+      "domain": "chart_pattern",
+      "name": "Broadening-formation volatility",
+      "observation": "Evaluate broadening-formation volatility using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "CHART_PATTERN-016",
+      "domain": "chart_pattern",
+      "name": "Chart Pattern integrated context validation",
+      "observation": "Evaluate this domain together with trend, volatility, liquidity, session and data-quality context on completed bars.",
+      "confirmation": "Require a reproducible, predeclared condition and independent confirmation; log the inputs and timestamp.",
+      "invalidation": "Invalidate when the original condition no longer holds or the predefined structural level is breached.",
+      "risk_note": "Research hypothesis only; include realistic costs, slippage, sample-size checks and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "domain": "market_structure",
+  "rules": [
+    {
+      "id": "MARKET_STRUCTURE-001",
+      "domain": "market_structure",
+      "name": "Higher-high higher-low sequence",
+      "observation": "Evaluate higher-high higher-low sequence using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-002",
+      "domain": "market_structure",
+      "name": "Lower-high lower-low sequence",
+      "observation": "Evaluate lower-high lower-low sequence using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-003",
+      "domain": "market_structure",
+      "name": "Break of structure",
+      "observation": "Evaluate break of structure using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-004",
+      "domain": "market_structure",
+      "name": "Change of character",
+      "observation": "Evaluate change of character using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-005",
+      "domain": "market_structure",
+      "name": "Swing high confirmation",
+      "observation": "Evaluate swing high confirmation using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-006",
+      "domain": "market_structure",
+      "name": "Swing low confirmation",
+      "observation": "Evaluate swing low confirmation using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-007",
+      "domain": "market_structure",
+      "name": "Range boundary identification",
+      "observation": "Evaluate range boundary identification using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-008",
+      "domain": "market_structure",
+      "name": "Prior-day high liquidity reference",
+      "observation": "Evaluate prior-day high liquidity reference using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-009",
+      "domain": "market_structure",
+      "name": "Prior-day low liquidity reference",
+      "observation": "Evaluate prior-day low liquidity reference using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-010",
+      "domain": "market_structure",
+      "name": "Opening-range structure",
+      "observation": "Evaluate opening-range structure using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-011",
+      "domain": "market_structure",
+      "name": "Trend transition filter",
+      "observation": "Evaluate trend transition filter using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-012",
+      "domain": "market_structure",
+      "name": "Multi-timeframe alignment",
+      "observation": "Evaluate multi-timeframe alignment using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-013",
+      "domain": "market_structure",
+      "name": "Compression before expansion",
+      "observation": "Evaluate compression before expansion using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-014",
+      "domain": "market_structure",
+      "name": "Displacement candle context",
+      "observation": "Evaluate displacement candle context using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-015",
+      "domain": "market_structure",
+      "name": "Market-session segmentation",
+      "observation": "Evaluate market-session segmentation using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "MARKET_STRUCTURE-016",
+      "domain": "market_structure",
+      "name": "Market Structure integrated context validation",
+      "observation": "Evaluate this domain together with trend, volatility, liquidity, session and data-quality context on completed bars.",
+      "confirmation": "Require a reproducible, predeclared condition and independent confirmation; log the inputs and timestamp.",
+      "invalidation": "Invalidate when the original condition no longer holds or the predefined structural level is breached.",
+      "risk_note": "Research hypothesis only; include realistic costs, slippage, sample-size checks and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-12-29 12:45:47 IST",
+  "index": "NIFTY 50",
+  "previous_close": 25390.65,
+  "open": 25401.3,
+  "high": 25428.95,
+  "low": 25192.45,
+  "last_traded": 25209.2,
+  "change_points": -181.45,
+  "change_percent": -0.71,
+  "advances": 6,
+  "declines": 44,
+  "unchanged": 0,
+  "52_week_high": 26373.2,
+  "52_week_low": 22179.9,
+  "source": "https://www.nseindia.com/market-data/live-equity-market",
+  "status": "Intraday snapshot; values may change after capture."
+}

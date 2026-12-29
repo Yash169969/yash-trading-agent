@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "domain": "psychology",
+  "rules": [
+    {
+      "id": "PSYCHOLOGY-001",
+      "domain": "psychology",
+      "name": "Predefined plan before entry",
+      "observation": "Evaluate predefined plan before entry using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-002",
+      "domain": "psychology",
+      "name": "No revenge trading",
+      "observation": "Evaluate no revenge trading using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-003",
+      "domain": "psychology",
+      "name": "No FOMO entry",
+      "observation": "Evaluate no fomo entry using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-004",
+      "domain": "psychology",
+      "name": "Accept planned stop",
+      "observation": "Evaluate accept planned stop using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-005",
+      "domain": "psychology",
+      "name": "No impulsive size increase",
+      "observation": "Evaluate no impulsive size increase using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-006",
+      "domain": "psychology",
+      "name": "Post-trade process review",
+      "observation": "Evaluate post-trade process review using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-007",
+      "domain": "psychology",
+      "name": "Separate process from outcome",
+      "observation": "Evaluate separate process from outcome using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-008",
+      "domain": "psychology",
+      "name": "Cooldown after consecutive losses",
+      "observation": "Evaluate cooldown after consecutive losses using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-009",
+      "domain": "psychology",
+      "name": "No trade when distracted",
+      "observation": "Evaluate no trade when distracted using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-010",
+      "domain": "psychology",
+      "name": "No overtrading after a win",
+      "observation": "Evaluate no overtrading after a win using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-011",
+      "domain": "psychology",
+      "name": "Journal rule violations",
+      "observation": "Evaluate journal rule violations using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-012",
+      "domain": "psychology",
+      "name": "Avoid confirmation bias",
+      "observation": "Evaluate avoid confirmation bias using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-013",
+      "domain": "psychology",
+      "name": "Avoid hindsight rewriting",
+      "observation": "Evaluate avoid hindsight rewriting using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-014",
+      "domain": "psychology",
+      "name": "Respect no-trade conditions",
+      "observation": "Evaluate respect no-trade conditions using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-015",
+      "domain": "psychology",
+      "name": "Consistency over excitement",
+      "observation": "Evaluate consistency over excitement using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PSYCHOLOGY-016",
+      "domain": "psychology",
+      "name": "Psychology integrated context validation",
+      "observation": "Evaluate this domain together with trend, volatility, liquidity, session and data-quality context on completed bars.",
+      "confirmation": "Require a reproducible, predeclared condition and independent confirmation; log the inputs and timestamp.",
+      "invalidation": "Invalidate when the original condition no longer holds or the predefined structural level is breached.",
+      "risk_note": "Research hypothesis only; include realistic costs, slippage, sample-size checks and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    }
+  ]
+}

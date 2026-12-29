@@ -1,0 +1,24 @@
+{
+  "name": "Chart Patterns",
+  "version": 1,
+  "patterns": [
+    "double_top",
+    "double_bottom",
+    "head_and_shoulders",
+    "inverse_head_and_shoulders",
+    "ascending_triangle",
+    "descending_triangle",
+    "symmetrical_triangle",
+    "bull_flag",
+    "bear_flag",
+    "rectangle_range",
+    "wedge"
+  ],
+  "rules": [
+    "Require objectively defined swing points",
+    "Define breakout confirmation before testing",
+    "Measure invalidation and stop location",
+    "Avoid look-ahead bias when detecting patterns",
+    "Track false breakouts and sample size"
+  ]
+}

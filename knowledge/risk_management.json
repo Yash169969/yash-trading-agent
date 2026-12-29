@@ -1,0 +1,21 @@
+{
+  "name": "Risk Management",
+  "version": 1,
+  "limits": {
+    "virtual_capital_inr": 1000,
+    "max_risk_per_trade_inr": 10,
+    "max_daily_loss_inr": 30,
+    "max_trades_per_day": 3,
+    "max_consecutive_losses": 2
+  },
+  "rules": [
+    "Protect capital before seeking return",
+    "Calculate quantity from stop distance and risk budget",
+    "Include charges, spread and slippage",
+    "Never widen a stop to avoid a loss",
+    "No averaging down",
+    "Stop after configured daily loss",
+    "Reject missing or invalid prices",
+    "Do not bypass risk gates"
+  ]
+}

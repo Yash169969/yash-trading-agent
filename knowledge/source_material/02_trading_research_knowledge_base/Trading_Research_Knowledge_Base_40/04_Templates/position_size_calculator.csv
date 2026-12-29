@@ -1,0 +1,2 @@
+﻿account_equity_inr,risk_fraction,risk_budget_inr,entry,stop,point_value_per_unit,estimated_cost_per_unit,raw_units,permitted_lot_size,rounded_down_lots,planned_loss_inr,warning
+200000,0.005,=A2*B2,500,495,1,0.2,=C2/((D2-E2)*F2+G2),1,"=ROUNDDOWN(H2/I2,0)",=J2*I2*((D2-E2)*F2+G2),Illustrative only; actual fills can exceed planned loss

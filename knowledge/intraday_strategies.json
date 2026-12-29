@@ -1,0 +1,22 @@
+{
+  "name": "Intraday Strategy Research",
+  "version": 1,
+  "strategies": [
+    "trend_following",
+    "breakout",
+    "momentum",
+    "pullback",
+    "reversal",
+    "opening_range_breakout",
+    "vwap_reclaim",
+    "range_mean_reversion"
+  ],
+  "rules": [
+    "Specify entry, stop, target and invalidation before testing",
+    "Define session/time filters",
+    "Include brokerage, taxes, spread and slippage",
+    "Test across multiple market regimes",
+    "Use walk-forward and out-of-sample validation",
+    "Do not optimize only for historical best result"
+  ]
+}

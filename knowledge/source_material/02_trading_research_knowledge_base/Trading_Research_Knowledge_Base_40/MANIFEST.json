@@ -1,0 +1,17 @@
+{
+  "created": "2026-12-29",
+  "unique_video_ids": 40,
+  "source_list_1_entries": 27,
+  "source_list_2_entries": 20,
+  "duplicate_ids_across_lists": 7,
+  "files_before_manifest": 87,
+  "scope_note": "Original educational research and templates; not verbatim transcripts; not live market data; synthetic charts clearly labelled.",
+  "verified_video_titles": 33,
+  "unverified_video_titles": 7,
+  "source_title_verification": "27 playlist titles from TranscriptFetch plus 6 additional video titles from earlier TranscriptFetch results; 7 IDs remain unverified.",
+  "firecrawl_research_added": "2026-12-29",
+  "market_snapshot_timestamp": "2026-12-29 12:45:47 IST",
+  "market_data_source": "https://www.nseindia.com/market-data/live-equity-market",
+  "additional_research_files": 8,
+  "market_data_caveat": "NIFTY snapshot is intraday, not closing data; charts in this supplement use captured NSE snapshot only."
+}

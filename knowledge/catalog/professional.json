@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "domain": "professional",
+  "rules": [
+    {
+      "id": "PROFESSIONAL-001",
+      "domain": "professional",
+      "name": "Use completed candles",
+      "observation": "Evaluate use completed candles using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-002",
+      "domain": "professional",
+      "name": "Prevent look-ahead bias",
+      "observation": "Evaluate prevent look-ahead bias using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-003",
+      "domain": "professional",
+      "name": "Separate train validation test periods",
+      "observation": "Evaluate separate train validation test periods using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-004",
+      "domain": "professional",
+      "name": "Out-of-sample validation",
+      "observation": "Evaluate out-of-sample validation using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-005",
+      "domain": "professional",
+      "name": "Walk-forward evaluation",
+      "observation": "Evaluate walk-forward evaluation using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-006",
+      "domain": "professional",
+      "name": "Record all rejected signals",
+      "observation": "Evaluate record all rejected signals using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-007",
+      "domain": "professional",
+      "name": "Include brokerage and taxes estimates",
+      "observation": "Evaluate include brokerage and taxes estimates using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-008",
+      "domain": "professional",
+      "name": "Include spread and slippage",
+      "observation": "Evaluate include spread and slippage using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-009",
+      "domain": "professional",
+      "name": "Check data quality",
+      "observation": "Evaluate check data quality using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-010",
+      "domain": "professional",
+      "name": "Avoid survivorship bias",
+      "observation": "Evaluate avoid survivorship bias using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-011",
+      "domain": "professional",
+      "name": "Report sample size",
+      "observation": "Evaluate report sample size using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-012",
+      "domain": "professional",
+      "name": "Report expectancy",
+      "observation": "Evaluate report expectancy using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-013",
+      "domain": "professional",
+      "name": "Report drawdown",
+      "observation": "Evaluate report drawdown using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-014",
+      "domain": "professional",
+      "name": "Monitor regime dependence",
+      "observation": "Evaluate monitor regime dependence using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-015",
+      "domain": "professional",
+      "name": "Version strategy parameters",
+      "observation": "Evaluate version strategy parameters using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "PROFESSIONAL-016",
+      "domain": "professional",
+      "name": "Professional integrated context validation",
+      "observation": "Evaluate this domain together with trend, volatility, liquidity, session and data-quality context on completed bars.",
+      "confirmation": "Require a reproducible, predeclared condition and independent confirmation; log the inputs and timestamp.",
+      "invalidation": "Invalidate when the original condition no longer holds or the predefined structural level is breached.",
+      "risk_note": "Research hypothesis only; include realistic costs, slippage, sample-size checks and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    }
+  ]
+}

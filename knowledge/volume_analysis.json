@@ -1,0 +1,18 @@
+{
+  "name": "Volume Analysis",
+  "version": 1,
+  "topics": [
+    "relative_volume",
+    "volume_spike",
+    "volume_climax",
+    "accumulation_hypothesis",
+    "distribution_hypothesis",
+    "volume_confirmation"
+  ],
+  "rules": [
+    "Compare volume with comparable time-of-day periods",
+    "A volume spike alone has no directional meaning",
+    "Use exchange/session-correct data",
+    "Do not claim participant identity from volume alone"
+  ]
+}

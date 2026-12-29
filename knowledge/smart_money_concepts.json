@@ -1,0 +1,70 @@
+{
+  "name": "Smart Money Concepts",
+  "version": 1,
+  "concepts": {
+    "liquidity": {
+      "definition": "Potential areas where stop and pending orders may cluster",
+      "types": [
+        "buy_side_liquidity",
+        "sell_side_liquidity"
+      ],
+      "rules": [
+        "Mark equal highs/lows and confirmed swing points",
+        "A level may or may not be swept",
+        "Do not infer institutional intent from price alone"
+      ]
+    },
+    "order_blocks": {
+      "definition": "A candidate price zone preceding a strong displacement move",
+      "rules": [
+        "Require displacement and structure context",
+        "Do not label every opposing candle an order block",
+        "Define zone boundaries consistently"
+      ]
+    },
+    "fair_value_gaps": {
+      "definition": "Three-candle imbalance where candle one and candle three ranges do not overlap",
+      "rules": [
+        "Measure boundaries mechanically",
+        "Check direction and context",
+        "Do not assume every gap fills"
+      ]
+    },
+    "market_structure": {
+      "patterns": [
+        "break_of_structure",
+        "change_of_character",
+        "higher_high",
+        "higher_low",
+        "lower_high",
+        "lower_low"
+      ],
+      "rules": [
+        "Use confirmed swing points",
+        "Distinguish wick from close beyond level",
+        "Avoid future candles in historical detection"
+      ]
+    },
+    "liquidity_sweeps": {
+      "definition": "Move beyond a visible level followed by rejection back through it",
+      "rules": [
+        "Identify level before sweep",
+        "Require close/re-entry confirmation",
+        "Avoid anticipatory entries"
+      ]
+    },
+    "inducement": {
+      "definition": "A hypothesis about liquidity attraction before a larger move",
+      "rules": [
+        "Treat as hypothesis, not fact",
+        "Require independent evidence",
+        "Never use alone"
+      ]
+    }
+  },
+  "risk_rules": [
+    "Predefine stop loss",
+    "Respect configured risk",
+    "No standalone SMC signal"
+  ]
+}

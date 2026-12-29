@@ -1,0 +1,5 @@
+{
+  "candlestick_module": "agent/advanced_patterns.py::detect_all_candlesticks",
+  "chart_pattern_module": "agent/advanced_patterns.py::detect_chart_patterns",
+  "smc_module": "agent/advanced_patterns.py::detect_liquidity_and_smc"
+}

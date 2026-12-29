@@ -1,0 +1,11 @@
+{
+  "starting_capital": 1000.0,
+  "max_risk_per_trade": 10.0,
+  "max_daily_loss": 30.0,
+  "max_trades_per_day": 3,
+  "max_consecutive_losses": 2,
+  "allow_short_selling": false,
+  "paper_only": true,
+  "minimum_reward_to_risk": 2.0,
+  "minimum_setup_score": 5
+}

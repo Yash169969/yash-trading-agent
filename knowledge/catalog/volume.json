@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "domain": "volume",
+  "rules": [
+    {
+      "id": "VOLUME-001",
+      "domain": "volume",
+      "name": "Relative-volume baseline",
+      "observation": "Evaluate relative-volume baseline using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-002",
+      "domain": "volume",
+      "name": "Volume expansion on breakout",
+      "observation": "Evaluate volume expansion on breakout using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-003",
+      "domain": "volume",
+      "name": "Low-volume pullback filter",
+      "observation": "Evaluate low-volume pullback filter using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-004",
+      "domain": "volume",
+      "name": "Volume climax caution",
+      "observation": "Evaluate volume climax caution using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-005",
+      "domain": "volume",
+      "name": "OBV divergence hypothesis",
+      "observation": "Evaluate obv divergence hypothesis using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-006",
+      "domain": "volume",
+      "name": "VWAP volume-weighted location",
+      "observation": "Evaluate vwap volume-weighted location using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-007",
+      "domain": "volume",
+      "name": "Volume dry-up in consolidation",
+      "observation": "Evaluate volume dry-up in consolidation using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-008",
+      "domain": "volume",
+      "name": "Delivery-volume context limitation",
+      "observation": "Evaluate delivery-volume context limitation using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-009",
+      "domain": "volume",
+      "name": "Opening volume normalization",
+      "observation": "Evaluate opening volume normalization using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-010",
+      "domain": "volume",
+      "name": "Volume-spread analysis context",
+      "observation": "Evaluate volume-spread analysis context using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-011",
+      "domain": "volume",
+      "name": "Thin-volume no-trade filter",
+      "observation": "Evaluate thin-volume no-trade filter using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-012",
+      "domain": "volume",
+      "name": "Volume confirmation on retest",
+      "observation": "Evaluate volume confirmation on retest using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-013",
+      "domain": "volume",
+      "name": "Volume anomaly review",
+      "observation": "Evaluate volume anomaly review using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-014",
+      "domain": "volume",
+      "name": "Session cumulative volume",
+      "observation": "Evaluate session cumulative volume using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-015",
+      "domain": "volume",
+      "name": "No volume-only entries",
+      "observation": "Evaluate no volume-only entries using completed OHLCV bars and explicitly defined parameters.",
+      "confirmation": "Require the relevant level/context plus a completed-bar confirmation; do not act on an intrabar guess.",
+      "invalidation": "Invalidate when the defining swing/level or setup condition fails; define the stop before any simulated entry.",
+      "risk_note": "Research hypothesis only. Include spread, slippage, fees, sample size and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    },
+    {
+      "id": "VOLUME-016",
+      "domain": "volume",
+      "name": "Volume integrated context validation",
+      "observation": "Evaluate this domain together with trend, volatility, liquidity, session and data-quality context on completed bars.",
+      "confirmation": "Require a reproducible, predeclared condition and independent confirmation; log the inputs and timestamp.",
+      "invalidation": "Invalidate when the original condition no longer holds or the predefined structural level is breached.",
+      "risk_note": "Research hypothesis only; include realistic costs, slippage, sample-size checks and out-of-sample validation.",
+      "automation_status": "reference_rule_not_standalone_signal"
+    }
+  ]
+}

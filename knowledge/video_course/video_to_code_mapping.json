@@ -1,0 +1,180 @@
+{
+  "aVGrr2hMY5o": {
+    "code": "VIDEO_01",
+    "url": "https://youtu.be/aVGrr2hMY5o",
+    "python_modules": [
+      "agent/video_strategies.py",
+      "agent/advanced_patterns.py",
+      "agent/strategy_lab.py",
+      "agent/pipeline.py"
+    ],
+    "mapped_patterns": [
+      "Head & Shoulders",
+      "Bull/Bear Flags",
+      "Double/Triple Top & Bottom",
+      "Rectangles",
+      "Symmetrical/Ascending/Descending Triangles",
+      "Broadening Triangles",
+      "Pennants",
+      "Cup & Handle / Inverted Cup & Handle",
+      "Rising/Falling Channels"
+    ]
+  },
+  "XHOxOGlaAKw": {
+    "code": "VIDEO_02",
+    "url": "https://youtu.be/XHOxOGlaAKw",
+    "python_modules": [
+      "agent/video_strategies.py",
+      "agent/advanced_patterns.py",
+      "agent/strategy_lab.py",
+      "agent/pipeline.py"
+    ],
+    "mapped_patterns": [
+      "Liquidity pools above resistance/below support",
+      "Stop-loss hunting",
+      "Fakeout/trap reversals",
+      "1m/5m/15m timeframes"
+    ]
+  },
+  "VX-JFo3w0AQ": {
+    "code": "VIDEO_03",
+    "url": "https://youtu.be/VX-JFo3w0AQ",
+    "python_modules": [
+      "agent/video_strategies.py",
+      "agent/advanced_patterns.py",
+      "agent/strategy_lab.py",
+      "agent/pipeline.py"
+    ],
+    "mapped_patterns": [
+      "Hammer",
+      "Engulfing",
+      "Inside Bar",
+      "Shooting Star",
+      "Doji"
+    ]
+  },
+  "3wa3PgeJtLM": {
+    "code": "VIDEO_04",
+    "url": "https://youtu.be/3wa3PgeJtLM",
+    "python_modules": [
+      "agent/video_strategies.py",
+      "agent/advanced_patterns.py",
+      "agent/strategy_lab.py",
+      "agent/pipeline.py"
+    ],
+    "mapped_patterns": [
+      "Rectangle",
+      "Flag",
+      "Head & Shoulders",
+      "Double Bottom",
+      "Wedge",
+      "Double Top"
+    ]
+  },
+  "gfGMtIoPJyY": {
+    "code": "VIDEO_05",
+    "url": "https://youtu.be/gfGMtIoPJyY",
+    "python_modules": [
+      "agent/video_strategies.py",
+      "agent/advanced_patterns.py",
+      "agent/strategy_lab.py",
+      "agent/pipeline.py"
+    ],
+    "mapped_patterns": [
+      "Support & Resistance",
+      "Pullback entries",
+      "Multi-timeframe analysis (5m/15m/30m)"
+    ]
+  },
+  "miaGZZusRnE": {
+    "code": "VIDEO_06",
+    "url": "https://youtu.be/miaGZZusRnE",
+    "python_modules": [
+      "agent/video_strategies.py",
+      "agent/advanced_patterns.py",
+      "agent/strategy_lab.py",
+      "agent/pipeline.py"
+    ],
+    "mapped_patterns": [
+      "Hammer",
+      "Morning Star",
+      "Spinning Top",
+      "Evening Star",
+      "Piercing Line",
+      "Shooting Star",
+      "Dark Cloud Cover"
+    ]
+  },
+  "7Rh15Nmkidc": {
+    "code": "VIDEO_07",
+    "url": "https://youtu.be/7Rh15Nmkidc",
+    "python_modules": [
+      "agent/video_strategies.py",
+      "agent/advanced_patterns.py",
+      "agent/strategy_lab.py",
+      "agent/pipeline.py"
+    ],
+    "mapped_patterns": [
+      "Traps",
+      "Hammer",
+      "Volume confirmation",
+      "Liquidity",
+      "Engulfing",
+      "Shooting Star",
+      "Fair Value Gaps"
+    ]
+  },
+  "Z1m66Is8lJ4": {
+    "code": "VIDEO_08",
+    "url": "https://youtu.be/Z1m66Is8lJ4",
+    "python_modules": [
+      "agent/video_strategies.py",
+      "agent/advanced_patterns.py",
+      "agent/strategy_lab.py",
+      "agent/pipeline.py"
+    ],
+    "mapped_patterns": [
+      "3-candle Fair Value Gap (FVG)",
+      "Liquidity alignment",
+      "1m/5m/15m timeframes",
+      "1:2 R:R"
+    ]
+  },
+  "L5ecDZE3BNQ": {
+    "code": "VIDEO_09",
+    "url": "https://youtu.be/L5ecDZE3BNQ",
+    "python_modules": [
+      "agent/video_strategies.py",
+      "agent/advanced_patterns.py",
+      "agent/strategy_lab.py",
+      "agent/pipeline.py"
+    ],
+    "mapped_patterns": [
+      "Flags",
+      "Wedges",
+      "Triangles",
+      "Cup & Handle",
+      "Head & Shoulders",
+      "Double Top/Bottom",
+      "Channels",
+      "Rectangles"
+    ]
+  },
+  "EVlQgmirnCg": {
+    "code": "VIDEO_10",
+    "url": "https://youtu.be/EVlQgmirnCg",
+    "python_modules": [
+      "agent/video_strategies.py",
+      "agent/advanced_patterns.py",
+      "agent/strategy_lab.py",
+      "agent/pipeline.py"
+    ],
+    "mapped_patterns": [
+      "Hammer",
+      "Hanging Man",
+      "Shooting Star",
+      "Inverted Hammer",
+      "Spinning Top"
+    ]
+  }
+}

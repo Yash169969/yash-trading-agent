@@ -1,0 +1,9 @@
+{
+  "categories": {
+    "A": "Directly taught & verified in all 10 uploaded transcripts (10/10 analyzed)",
+    "B": "Reasonably inferred parameter tolerances (e.g., S/R proximity %, RVOL thresholds)",
+    "C": "Additional engineering safeguards (PAPER_ONLY gate, risk caps, anti-look-ahead, NSE fees)",
+    "D": "Standard mathematical definitions for indicators and chart geometry"
+  },
+  "transcript_access_summary": "10/10 full transcripts verified and integrated into executable Python."
+}

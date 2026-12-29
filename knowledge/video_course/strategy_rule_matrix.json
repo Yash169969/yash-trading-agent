@@ -1,0 +1,5 @@
+{
+  "total_strategies": 40,
+  "module": "agent/strategy_lab.py",
+  "playbook": "agent/strategy_playbook.py"
+}

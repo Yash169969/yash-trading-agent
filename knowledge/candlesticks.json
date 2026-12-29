@@ -1,0 +1,56 @@
+{
+  "name": "Candlestick Knowledge",
+  "version": 1,
+  "patterns": [
+    {
+      "name": "doji",
+      "type": "indecision",
+      "rules": [
+        "Small real body relative to range",
+        "Interpret with prior trend and location",
+        "Do not trade in isolation"
+      ]
+    },
+    {
+      "name": "hammer",
+      "type": "potential_bullish_reversal",
+      "rules": [
+        "Small body near candle high",
+        "Long lower wick",
+        "Require downtrend context and confirmation"
+      ]
+    },
+    {
+      "name": "shooting_star",
+      "type": "potential_bearish_reversal",
+      "rules": [
+        "Small body near candle low",
+        "Long upper wick",
+        "Require uptrend context and confirmation"
+      ]
+    },
+    {
+      "name": "bullish_engulfing",
+      "type": "potential_bullish_reversal",
+      "rules": [
+        "Bullish real body engulfs prior bearish real body",
+        "Check location and volume",
+        "Wait for confirmation"
+      ]
+    },
+    {
+      "name": "bearish_engulfing",
+      "type": "potential_bearish_reversal",
+      "rules": [
+        "Bearish real body engulfs prior bullish real body",
+        "Check location and volume",
+        "Wait for confirmation"
+      ]
+    }
+  ],
+  "principles": [
+    "Candles are probabilistic evidence, not guarantees",
+    "Use completed candles for signals",
+    "Include spread, slippage and liquidity"
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "source_archive": "angel_one_trading_2_FINAL_CONSOLIDATED_WITH_ENGINE_TEST.zip",
+  "total_files": 94,
+  "non_pycache_files": 69,
+  "files": [
+    {
+      "path": "FINAL_PACKAGE_CONTENTS.md",
+      "size_bytes": 673,
+      "sha256": "e099c928d0548ef7b37a660d8127a9ce618283511e4740691cd52e2aef811753"
+    },
+    {
+      "path": "MILESTONES.md",
+      "size_bytes": 772,
+      "sha256": "efb60ac8ee8257d78e24d985c72b63f5c88f54016821a6ace649aa377b630348"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3026,
+      "sha256": "9c26a7495e25609390477f8d8ebcf0f6dab1044b47bc2fa2775c9a41f27f719e"
+    },
+    {
+      "path": "README_FINAL.md",
+      "size_bytes": 2210,
+      "sha256": "6dab8ae28b07e7217d6fe803a3fafe42668556295e6e9d171eb3a2ec424564a3"
+    },
+    {
+      "path": "config.json",
+      "size_bytes": 261,
+      "sha256": "9c79a4f3b2c145849d5a0b9fe21357775a694692c90d32f33219709a20e4b904"
+    },
+    {
+      "path": "main.py",
+      "size_bytes": 2771,
+      "sha256": "a212d6e99a714d29b9425f5953758096e96d884e3984f88e2026228833fbfb72"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 34,
+      "sha256": "9eb0b3145fb0787ad31757118027d747d9a5eb16025eae76b997077aff280de7"
+    },
+    {
+      "path": ".github/workflows/paper-trading.yml",
+      "size_bytes": 858,
+      "sha256": "870eff32309916043e8526ec852ed1f8c0197f7b49a06e61e807bb58cd84922c"
+    },
+    {
+      "path": ".github/workflows/trading-engine-test.yml",
+      "size_bytes": 686,
+      "sha256": "1cd46e20dce54c0fd78901cda8c0e7fcdd9f816029eb501d1bfd46cca051fe90"
+    },
+    {
+      "path": "agent/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "agent/decision_engine.py",
+      "size_bytes": 3619,
+      "sha256": "7bf8a9610fe6e36a8799f68a77481bc94d7c53d3a09d8bf81655b27d21bc7d69"
+    },
+    {
+      "path": "agent/decision_engine_v2.py",
+      "size_bytes": 1794,
+      "sha256": "44bdc15e0d766557ff176f6f8887ca6dc1767872f369f6da21874059a0f3cb8d"
+    },
+    {
+      "path": "agent/intelligence.py",
+      "size_bytes": 4775,
+      "sha256": "75b4fa7b976c5e2cf46dda86fa07124ce87309a15907352e34ea4f32a052f5fb"
+    },
+    {
+      "path": "agent/knowledge.py",
+      "size_bytes": 494,
+      "sha256": "4a6c6ccec2649ecb28fe34b2eb5eb01ca4aa2126046837cace7eb1bf152cc056"
+    },
+    {
+      "path": "agent/patterns.py",
+      "size_bytes": 3003,
+      "sha256": "b3bf577d9aa21cc0e0ecf958a7749c888d7470f31114cf0a8d7d50cbeefc8726"
+    },
+    {
+      "path": "agent/reasoning.py",
+      "size_bytes": 1460,
+      "sha256": "64412bbe8243061db27afc1bae97126d2849fff02180dcab660cdc62304f5ba6"
+    },
+    {
+      "path": "agent/rule_catalog.py",
+      "size_bytes": 819,
+      "sha256": "d99b2a94ebf6292b3e44d0e538c016603ac6e470bbe6554090ca8cdebb595010"
+    },
+    {
+      "path": "agent/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 154,
+      "sha256": "86bb0d3327ebb6b150a4b2cc039f1dda2cee8ad6f9c75f28ea8360c7918cd0ef"
+    },
+    {
+      "path": "agent/__pycache__/decision_engine.cpython-313.pyc",
+      "size_bytes": 4103,
+      "sha256": "fdd77a2abfc85b4942e76d201d3678039b424bb12362652ee1eaae77d17ac297"
+    },
+    {
+      "path": "agent/__pycache__/decision_engine_v2.cpython-313.pyc",
+      "size_bytes": 2561,
+      "sha256": "616021b33e683e74b69de5dc6dc3fd361901add8c2c2a93d8ccd306ff7539d67"
+    },
+    {
+      "path": "agent/__pycache__/intelligence.cpython-313.pyc",
+      "size_bytes": 11922,
+      "sha256": "a03ed6a48bb5ca813e7d23aca8bc56359490599af28b00da61fa98893235604e"
+    },
+    {
+      "path": "agent/__pycache__/knowledge.cpython-313.pyc",
+      "size_bytes": 1105,
+      "sha256": "4c604fe7e2ac00efd33341ba2195e3a5b496f770fd61dac9f63220344c872d2d"
+    },
+    {
+      "path": "agent/__pycache__/patterns.cpython-313.pyc",
+      "size_bytes": 5556,
+      "sha256": "0195f4ac80c62db07d684395f97926cfcb4f346fae9113c8cfc427d49cf8ca47"
+    },
+    {
+      "path": "agent/__pycache__/rule_catalog.cpython-313.pyc",
+      "size_bytes": 2084,
+      "sha256": "822c0ff34690090436894bcb01db0526bcc286ae319f6d5d1356056980987666"
+    },
+    {
+      "path": "backtesting/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backtesting/engine.py",
+      "size_bytes": 3645,
+      "sha256": "4b5247392b22a0e0f2255adfb5300d6c2022393398c867eeae051cd0d37d0b0a"
+    },
+    {
+      "path": "backtesting/performance.py",
+      "size_bytes": 727,
+      "sha256": "9d25aed640c770554e4c477c7547df5f3c24e98bd4b1bf171dc63934b7fec9c0"
+    },
+    {
+      "path": "backtesting/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 160,
+      "sha256": "477c71d39493ea9d3cf038c88964acb1a5cf4496ec035cf88b3753df05f853de"
+    },
+    {
+      "path": "backtesting/__pycache__/engine.cpython-313.pyc",
+      "size_bytes": 6193,
+      "sha256": "1268d8a8749965fe485cf992ba8cbfca8c99561fa191ecb7710cc29edd190b9e"
+    },
+    {
+      "path": "examples/engine_test_ohlcv.csv",
+      "size_bytes": 4995,
+      "sha256": "9b9ae1d6acde84754690572b486bd86dfd192f77e2c1dba4ca23136731174b02"
+    },
+    {
+      "path": "examples/sample_ohlcv.csv",
+      "size_bytes": 263,
+      "sha256": "bd05aaefed998d7c2a513e05690265312e9e5afb43768372dbf426dc70c05893"
+    },
+    {
+      "path": "knowledge/candlesticks.json",
+      "size_bytes": 1408,
+      "sha256": "706407462b3af0313210a6355e4ba1631dc11f7c1a8fd62946428819b2beb455"
+    },
+    {
+      "path": "knowledge/chart_patterns.json",
+      "size_bytes": 576,
+      "sha256": "bfa87a0a034e539cb7f1c6d23bcaded85afa6b9f4ed0cdd849d05cb18de2d296"
+    },
+    {
+      "path": "knowledge/indicators.json",
+      "size_bytes": 1428,
+      "sha256": "03115af1e6655a33d4e77b9300826c8cff02101c527ed64c0fcc5acd04e9179b"
+    },
+    {
+      "path": "knowledge/intraday_strategies.json",
+      "size_bytes": 568,
+      "sha256": "78974d34984f51d5a5cb72c1367e376e3754b4cfe23d435f5946c8868c8ea852"
+    },
+    {
+      "path": "knowledge/market_structure.json",
+      "size_bytes": 431,
+      "sha256": "8a08677a0552c02279db36e1da2efe7a11f4f2e48ab92a95830877b6d43559e4"
+    },
+    {
+      "path": "knowledge/momentum.json",
+      "size_bytes": 409,
+      "sha256": "c37bfed7437376156e00966b6c0e8f3875a5222a5d5f7a352ce1be2f85794199"
+    },
+    {
+      "path": "knowledge/price_action.json",
+      "size_bytes": 451,
+      "sha256": "554348ae038cbb6fcd097e86934893394fade742d26719e652856eb9bbd78343"
+    },
+    {
+      "path": "knowledge/professional_trading.json",
+      "size_bytes": 850,
+      "sha256": "2b223dd45298feda2d8d1ad0b005d5a50aac45e25c1653ef1df4d500477949b7"
+    },
+    {
+      "path": "knowledge/risk_management.json",
+      "size_bytes": 570,
+      "sha256": "0797e2c6bd78d7e7cac9762408076403816227f0f87aae6c05f9b46120bf69d6"
+    },
+    {
+      "path": "knowledge/smart_money_concepts.json",
+      "size_bytes": 2038,
+      "sha256": "c42d6cc2089a2e3ba93672514c1df1b4d8dd618c2740c69c03ebb3364841558d"
+    },
+    {
+      "path": "knowledge/trading_psychology.json",
+      "size_bytes": 337,
+      "sha256": "880a9cf454cbb07d52dff08337ddc68f7b539c68679f042fda7a2fdbc987b1e3"
+    },
+    {
+      "path": "knowledge/volume_analysis.json",
+      "size_bytes": 448,
+      "sha256": "c8da28c2266bea076cd97f0fe3c0577dba260a94b7d97515ee7676dc161d221c"
+    },
+    {
+      "path": "knowledge/catalog/candlestick.json",
+      "size_bytes": 11276,
+      "sha256": "4333bda424a14f516965b7baaf3e9ffe0e0f9eab892814b57e6082fea20a5055"
+    },
+    {
+      "path": "knowledge/catalog/chart_pattern.json",
+      "size_bytes": 11290,
+      "sha256": "2a417ba242c4d75ec46083a9d61802b158b3bbf6af448954eba3ba74c1d85c6b"
+    },
+    {
+      "path": "knowledge/catalog/decision.json",
+      "size_bytes": 11144,
+      "sha256": "52b80d7d6d7392f8e9b813f87f90ac58499f518ce5240051d85b324478d86b5b"
+    },
+    {
+      "path": "knowledge/catalog/indicator.json",
+      "size_bytes": 11016,
+      "sha256": "129381a6d02b25a5b60b1b9f08239256a3330aa2b166f32bf53f53d511257e3e"
+    },
+    {
+      "path": "knowledge/catalog/intraday_strategy.json",
+      "size_bytes": 11352,
+      "sha256": "87758c5cfa7111316b5ce61661006ee939642b6e7d6556ed06b05eb257c0b9bd"
+    },
+    {
+      "path": "knowledge/catalog/market_structure.json",
+      "size_bytes": 11368,
+      "sha256": "35daa40739ea28195c5d1351301d72012f579c5529f396932adbeccb82e37cd5"
+    },
+    {
+      "path": "knowledge/catalog/price_action.json",
+      "size_bytes": 11202,
+      "sha256": "97ac555e9d56760ec51fc3f3fc40c4f2d6e769a553d1626493ca475bfcd856bf"
+    },
+    {
+      "path": "knowledge/catalog/professional.json",
+      "size_bytes": 11176,
+      "sha256": "407dbeac9b9c94d417bcf210b7a707ecd822e2628f03a6b0359258367bd0283b"
+    },
+    {
+      "path": "knowledge/catalog/psychology.json",
+      "size_bytes": 11114,
+      "sha256": "d879d623b54abe8694736f2120af9c350406bcc96aeb9c960083aa8df2e06650"
+    },
+    {
+      "path": "knowledge/catalog/reasoning.json",
+      "size_bytes": 11226,
+      "sha256": "f26c876c56f75300ce196ed0b051df5a9bfa5a5f7a51c68a984d6a04866ddc8b"
+    },
+    {
+      "path": "knowledge/catalog/risk.json",
+      "size_bytes": 10834,
+      "sha256": "b8540ea91d7de630717b20bd3ac2c19b461729dbb075c63892ab4b1f7018656e"
+    },
+    {
+      "path": "knowledge/catalog/smart_money.json",
+      "size_bytes": 11250,
+      "sha256": "1914be95c67855983b499efc729d2ebac0f65b788720d80e28fd06960a6b9263"
+    },
+    {
+      "path": "knowledge/catalog/volume.json",
+      "size_bytes": 11044,
+      "sha256": "bf5ef0e55e503f994f42aeb388d789b22bd0ab6b276aa8aada8d04604ca917c1"
+    },
+    {
+      "path": "market_data/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "market_data/csv_loader.py",
+      "size_bytes": 1309,
+      "sha256": "0a8c883177db763bc031187b07bc6756199d543ce6697bec6c2e47c3b42ca39f"
+    },
+    {
+      "path": "market_data/demo.py",
+      "size_bytes": 607,
+      "sha256": "a5b83f5f4eacfc8bc485c35002b85a118d4050035b08f09a4d584c23c94f9e7b"
+    },
+    {
+      "path": "market_data/indicators.py",
+      "size_bytes": 1611,
+      "sha256": "457fa58fbac8e05ce3d25dd49e345626101fbe955f50c9d6e9fadef44dd88a74"
+    },
+    {
+      "path": "market_data/scanner.py",
+      "size_bytes": 678,
+      "sha256": "c861e6d1ad623662e097646b714943173f06f575e523d0f6717ae7cc92c49955"
+    },
+    {
+      "path": "market_data/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 160,
+      "sha256": "ee2bb2bf22fb024f123cc9ecb8682268a7b17888eb7e9e54ffadf2cf37786564"
+    },
+    {
+      "path": "market_data/__pycache__/demo.cpython-313.pyc",
+      "size_bytes": 980,
+      "sha256": "7d5050f4e56b49efccfa4b5f9b6fa77be9b15b3eb251255a37c09a307605fa78"
+    },
+    {
+      "path": "market_data/__pycache__/indicators.cpython-313.pyc",
+      "size_bytes": 2706,
+      "sha256": "f9e93ebb16715e3e6e23c3e0da6475c1aa1a857b911ea4e8389d95c95be41dd7"
+    },
+    {
+      "path": "market_data/__pycache__/scanner.cpython-313.pyc",
+      "size_bytes": 940,
+      "sha256": "5202363cd69684afc417a04d720be742f7fdf7bfa2d6815474aefc9d0f789ca8"
+    },
+    {
+      "path": "storage/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "storage/paper_ledger.py",
+      "size_bytes": 2707,
+      "sha256": "baaf64ec01091c0325c7da0a2ff1cd9a6c42788280ae7f0e8d3d9f6afba883b0"
+    },
+    {
+      "path": "storage/trade_history.py",
+      "size_bytes": 578,
+      "sha256": "942db723314a96fb6e2dea3c8e58386bc8cd6ba37782d88c470c2b40780b7b87"
+    },
+    {
+      "path": "storage/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 156,
+      "sha256": "e78e463a33313b3d780e54ea5fc56e741741150a3fe87199e0df4eabe8fd5019"
+    },
+    {
+      "path": "storage/__pycache__/paper_ledger.cpython-313.pyc",
+      "size_bytes": 5357,
+      "sha256": "4f0ae0eec5bfb0cb9598ce3ced9b157d9cb39ddfb0271a411520e730cc2f2ae9"
+    },
+    {
+      "path": "strategies/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "strategies/breakout.py",
+      "size_bytes": 620,
+      "sha256": "1962f881d9ba45479443b448d36b93a32ffb27bc2cb1dcbfb06d79a81a12357c"
+    },
+    {
+      "path": "strategies/common.py",
+      "size_bytes": 1360,
+      "sha256": "6c4ff85a232e2046b886e054e953fae2921f6258ca16fd9bfbc004e795b0da78"
+    },
+    {
+      "path": "strategies/momentum.py",
+      "size_bytes": 643,
+      "sha256": "ea73e72fe954dd9f9e73fea3020a84ff9f411dcd4afc3ac0dea734ce296498a1"
+    },
+    {
+      "path": "strategies/pullback.py",
+      "size_bytes": 632,
+      "sha256": "acacf626041c85a9ed5e3e77f7a8e1ac89d3c49d5adbf0ae8dbaec6081b22ad9"
+    },
+    {
+      "path": "strategies/reversal.py",
+      "size_bytes": 694,
+      "sha256": "d98a4aeff46cb50e7f5f3c5e72a0dd3fbbcb923d02d98f79caa5d82787452ffc"
+    },
+    {
+      "path": "strategies/trend_following.py",
+      "size_bytes": 540,
+      "sha256": "94fc8af5713efb84d12ef90ff3b385f039f5829878549e376d35f914b2d9bba6"
+    },
+    {
+      "path": "strategies/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 159,
+      "sha256": "8acfc5d3d1c28b7eff5952f08717f4cbb081758242763ed3fe5e14c7e4be3357"
+    },
+    {
+      "path": "strategies/__pycache__/breakout.cpython-313.pyc",
+      "size_bytes": 1332,
+      "sha256": "d0d7f5ebcd57aac1d4e8f5bb14db56203b8100a7dab526b031d4d139655545af"
+    },
+    {
+      "path": "strategies/__pycache__/common.cpython-313.pyc",
+      "size_bytes": 2278,
+      "sha256": "e603a3c8125ad209fa0b5b019c7f63dd893aff4938bd9afbae146515ff3249a8"
+    },
+    {
+      "path": "strategies/__pycache__/momentum.cpython-313.pyc",
+      "size_bytes": 953,
+      "sha256": "83334d12f78f1605374e6f78e1a6367c4e25aa0be8d4fa5723b4a82569ce6768"
+    },
+    {
+      "path": "strategies/__pycache__/pullback.cpython-313.pyc",
+      "size_bytes": 921,
+      "sha256": "c46d0968a7b794159b462746a16590205bf2f90339815f829d4345fac6dd572f"
+    },
+    {
+      "path": "strategies/__pycache__/reversal.cpython-313.pyc",
+      "size_bytes": 1031,
+      "sha256": "f5fbbf97b88026e26625138d9128041fab195449e6731ffce9bf76dcafd204aa"
+    },
+    {
+      "path": "strategies/__pycache__/trend_following.cpython-313.pyc",
+      "size_bytes": 931,
+      "sha256": "b1e6d0ccd0e2c0da85bbe64b50df7bc856b9fd32c2e8499e75dc598cf8582a60"
+    },
+    {
+      "path": "tests/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_core.py",
+      "size_bytes": 1597,
+      "sha256": "8fa94915d44bb322fe07b64ccce1c916c9907325c2f438d3cedc28b45bb15aba"
+    },
+    {
+      "path": "tests/test_extended.py",
+      "size_bytes": 1197,
+      "sha256": "54e569f3bf32c160af387e1c9ce3c84f6a39e66b47f28a992599f3ef4c50d18f"
+    },
+    {
+      "path": "tests/test_intelligence.py",
+      "size_bytes": 1257,
+      "sha256": "4ccc11a1e072ac7a308e851366e2dfd4db58af54f37d64872d2de1925b50e0e0"
+    },
+    {
+      "path": "tests/__pycache__/test_core.cpython-313.pyc",
+      "size_bytes": 3064,
+      "sha256": "61829bb08abb346456aa0c86f393762d9eda625e2debfe9ed6fc609c6aef12b0"
+    },
+    {
+      "path": "tests/__pycache__/test_extended.cpython-313.pyc",
+      "size_bytes": 2801,
+      "sha256": "8630ed31a9fb9c9f54d7ec6c8db448632ce67390f9f1d69701628d28cb064cd0"
+    },
+    {
+      "path": "tests/__pycache__/test_intelligence.cpython-313.pyc",
+      "size_bytes": 3460,
+      "sha256": "019675fca31b9331dac75a74281c132ab2613a86d18b144e380821bb842ca3d1"
+    },
+    {
+      "path": "tools/inspect_patterns.py",
+      "size_bytes": 403,
+      "sha256": "91872a12ff5fc007d9e95faa7acf4ee1540a48bfadf0731bf7812f63aac3a064"
+    },
+    {
+      "path": "tools/run_backtest.py",
+      "size_bytes": 728,
+      "sha256": "434af6adf417d9bfc29cf54f7ef3cc875609bd85f364e0e912f2dce8540f9562"
+    },
+    {
+      "path": "tools/run_intelligence_demo.py",
+      "size_bytes": 1032,
+      "sha256": "7380d6f767d4a4cb4b8b9cd7ca00576d434f977688da240c037d56a98edf9c59"
+    }
+  ]
+}

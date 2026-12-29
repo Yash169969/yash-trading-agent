@@ -1,0 +1,18 @@
+{
+  "name": "Momentum Analysis",
+  "version": 1,
+  "topics": [
+    "relative_volume",
+    "rate_of_change",
+    "momentum_acceleration",
+    "divergence",
+    "exhaustion",
+    "trend_strength"
+  ],
+  "rules": [
+    "Compare momentum across consistent lookback windows",
+    "Divergence is a warning, not a standalone entry",
+    "Avoid chasing extended candles",
+    "Validate using out-of-sample data"
+  ]
+}

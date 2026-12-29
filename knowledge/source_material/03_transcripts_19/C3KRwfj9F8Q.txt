@@ -1,0 +1,359 @@
+- Hey hey! What's up my friend? So welcome to the ultimate candlestick pattern trading course, right? In this course, right? You'll learn how to identify
+high probability trading setups so you can profit in
+bull and bear markets. Now some of you might be thinking, right? I'm new to trading, right? Would this help me? I have no idea about candlestick patterns, I don't know technical analysis. Don't worry, right? Because in this course, right? I'll walk you through step
+by step from A to Z, right? On how to trade candlestick patterns even if you have no trading experience. And by the end of this session, right? I can assure you that you will be able to trade candlestick patterns
+like a pro, sounds good? Then let's begin. So now the first thing, right? To get started is what
+is a candlestick pattern? Okay, so a candlestick pattern is essentially a method, right? Of reading a price chart. It originated back in Japan, right? That's the history. And the key component
+of a candlestick chart is that it shows you four things. It shows you the opening price, the price, the high of the session, the low of the session and
+the closing price, Okay? So when I use the term session it can mean different things, right? If you're looking at candlestick charts on a daily timeframe, it
+means the high of the day. If you're looking at candlestick charts on the one-hour time frame, it means the high of the
+one-hour session, okay? So it can mean they're different things depending on the time
+frame you're looking at. We'll cover that in more details later. So now how do you read
+a candlestick pattern? Or how do you read a candlestick chart? So remember there are only four things, the open, the high,
+the low, and the close. So we're looking at this, right? You can see that the candles are usually typically two colors, either you know, green, red, or perhaps it can be black, white, right? Sometimes you can even you know, change the color if you want, but generally, the most
+common color is green and red. So when you see a green
+candlestick pattern, right? It means that the price has
+closed higher for a session. So we can see that this
+is the opening price, and this line over here,
+this is the opening price. This is the closing price. And when you see this
+black shadow over here, we call this a wick, right? This is the upper wick, this
+is the highs of the session. And this over here is
+the lows of the session, alright, this point over here. So likewise, right? On the other hand, the red
+color bar, the bearish bar, the open is at the opposite side. The open now is on top, right? Over here, the open. And the close is at the bottom. And the lows of the
+session is here, over here, and the highs of the session is here. So the main difference
+between a bearish bar and a bullish bar is
+that the open and close are the opposite side. For a bullish bar, it means the price has closed higher for a session. The open is always below the close. For a bearish bar, it means that the price has closed lower for the session, and the open has to be
+above the close, okay? So now let's try to understand and know this candlestick patterns in more depth. So first thing, right? You'll notice that, is
+that candlestick patterns, there are two main component to it, right? One is what we call the body, this portion here is the body, right? This green area. And this black shadow thing is
+what we call the wick, right? So the body pretty much tells you, right? Who's in control. So in this case, you can see that a buyer is the opening prices over here, and the buyers push price
+up all the way up higher, and finally closing in
+this highs of the session. However, you can neglect
+this shadow as well. Because what it's telling you is that there is price rejection,
+there is you know, rejection of higher prices. Because if you think about this, right? This was once the highs of the session. So what this tells you is
+that at one point in time the sellers actually pushed the price from this highs down lower, right? Until price closed over here, alright, until it closed over here. So if you think about this, right? This is actually a form
+of price rejection, right? Rejection of higher prices. So there are two components
+to a candlestick pattern, the body and the wick. The third thing that I want
+you to know is this, right? Where did the... Or rather what is the size of the body relative to the weight? Because you can see over here again, you have just a wick and the body. But this time around, the message is completely
+different, right? If you look at this
+candlestick pattern over here, it shows that yes the
+price did close higher, the price open here at this level, and it closed over here, right? This is the close, this is the open. However, you look at the wick, notice the price rejection. Because at one point in time, right? The highs of the session is
+over here, at this point. And the only way for the price to actually close at this
+level is that a price, right? Has to come all the way
+down from the highs, and then finally closing at this level. So what does this tell you? It tells you that yes, right? The buyers did push the price up slightly higher for the session, but there was an immense
+amount of selling pressure, a strong price rejection, right? That actually pushed the price
+lower during the session. So you can see that over here, this isn't a very bullish pattern. In fact, it's quite
+bearish as it shows you that the immense selling
+pressure by the sellers. Okay, so you I also want
+you to pay attention to actually these three things. Number one is the body,
+number two is the wick, and number three is the body
+relative to the wick, right? The size of the body relative to the wick. Usually if the wick is
+much longer than the body, it's a sign of price rejection, okay? So, this is how you read
+candlestick patterns, just three components, the body, the wick, and the body relative to the wick. So moving on, right? Let's look at a few variations, right? To candlestick patterns. So the first one I think is something that you are probably you know, familiar with the price
+actually opened here, open, then it closed. This is the highs, this is
+the lows of the session, this is a close, right? I'll call it C. Then in terms of the meaning behind it, you can see it's quite straightforward. The price open near the lows. It tried to come down lower, got rejected, then it finally close near the highs. At one point in time it was actually at this level over here, meaning the buyers were at this
+level at one point in time, and the sellers came in
+push, price slightly lower, and finally closing near the highs. So, it's a sign of strength. How about this candle? Can see that a price open
+here, and it closed over here. So when the market just opened, right? Possibly what happened is
+that a price came down lower, the sellers were in control,
+then the buyers took charge and push price all the way back up higher, back towards this highs. And then finally the sellers came back in, and you know the market
+closed at this price level. So generally, the meaning behind it is that there is you know,
+indecision in the markets. Both buyers and sellers
+are present, right? And the market just
+inched slightly up higher. So if you ask me generally, this is what we call
+an indecision pattern. And if you look at this
+last candlestick pattern, try the price open here, market came down all the way down lower, sellers are in control,
+then the buyers took charge and reverse back and finally
+closing near the highs. So the meaning of this
+pattern is rejection of lower prices, the buyers
+are clearly in control, okay? Moving on right just
+the opposite variation this one I think, I don't
+think as much to go through, it's just the opposite to what we have just shared earlier, okay? This is instead... This is the selling version of it. So now let's do a quick recap shall we? A candlestick chart, right? Shows you who's in control, alright? Remember I said pay attention
+to the body, the wick, and the body relative to the wick. That is important as well, right? Because if you can have
+a bullish close button if you're wick is much
+longer than the body, right? It's still a sign of
+price rejection, okay? So moving on, candlesticks
+on different time frames. So earlier, right? If you recall, I said a candlestick chart can appear on different time frames, daily, one-hour, whatsoever. And if you look at this, right? This is a candlestick chart on the 16 minutes timeframe, right? Which is the one hour. So you can see that this
+means that every hour, one of this bar will be printed, right? Every hour, this bar be printed. One hour this bar is printed, one hour later, this bar is printed, one hour later, this bar is printed. So a bar is printed on
+the screen every one hour. And if you look at this one over here, this is the daily timeframe, okay? See this over here, one, sorry, one D right, means daily, right? This means that every single bar is printed after a day, okay? So Monday, there'll be a bar, Tuesday, there is one bar, Wednesday, there is one bar, and etc. So this is how candlestick
+patterns, right? Can form on the different time frames. So now, I want to walk
+you through something what we call combining
+candlestick patterns. Because candlestick patterns, they are essentially just showing you the price of the different sessions. And if you think about this, right? This can be combined, right? For example, let me share with you, right? If you look at this, just imagine, and let's say this is a
+one hour candle, right? The green one is one
+hour, red one is one hour. So now, when you combine
+these two candlestick pattern, this one over here, what time
+frame is this candle gonna be? Well, one hour plus one hour, this will be a two hour candle, alright? And how did this two
+hour candle come about? Very simple, right? A two hour candle simply means, right? And then if I was the high
+over the last two hours, what is the low over the last two hours? The opening price of the first hour? And a closing price, right? At the second hour, simple? So if you look at this, right? This is essentially the open. This is the closed. This is the highs, let's call it H, and this is the lows, right? Let's call it L. So you can see that where
+did we get the open from? We get the open from the first candle. Because this is the first candle, the first hour of the two hours. So this is the open, so this is why we have the open over here. Now where is the high? The high is simply the highest point between these two candles. So in this case, the highs
+between these two candles is pretty much the same. So this is the highs. What about the lows? The lows is essentially the lowest point between these two candles, between these two one-hour candles. And the low is actually this
+over here which gut is this. And where is the close? Well, the close is essentially the close of the second candle, which
+is this one over here, this candle close at this price level, and that's why you got this close. So when you combine these two candles, this one plus this one, you're gonna get this bearish looking price
+rejection on your chart. Does it make sense? Okay, let's look at some real examples. So if we look at this chart, right? This is the chart of the
+one-hour time frame, okay? Just pay attention. I want you to pay attention
+to this two areas, right? This two candle, this one, this
+one, and this one, this one. Briefly visualize in your head, right? Hey, let's say I'm gonna move to a two hour time frame right now. How will this patterns change? So let me give you five
+seconds to kind of you know, work on your visualization. One, two, three, four, five, alright? So let's have a look. So you saw those two patterns earlier, it pretty much is reflected like this on the two hour time frame. Can you see what happened? The two one-hour candles
+are simply combined to form the pattern that
+you are seeing right now. Okay, let me just go back
+a little bit so you can see right this one over here,
+this one plus this one, and this one plus this one. So what happens, is you get
+this candlestick pattern over here, and this
+candlestick pattern over here. Alright, so let's just
+to walk you through. Why is this green color? Because the second candle did
+close higher above the first. So if you look at it, this
+second candle over here, it did close higher
+above this one over here. So that's why you got
+a bullish close, okay? And similar for this, right? This candle, it close, right? But it didn't exceed
+the open of this candle, so that's why it's still red
+on the two hour time frame. As you can see over here,
+and over here, okay? So by now I hope you kind of understand how candlestick patterns can be combined. So this is very useful, right? When you're looking at a price chart, let's see the one hour time frame. And you can't make sense out of it, right? So you're gonna see
+clearly what you can do is go on to a two hour time frame and things might be different or you might get a clearer
+view of what's happening. Similarly, if you're on
+a four hour timeframe, you can make sense out of it. Go up to the eight hour time frame and things might be clearer for you, okay? So this is the so called
+usefulness, right? Of combining candlestick
+patterns and kind of you know, just understanding what's
+going on on the big picture. So now, how not to trade
+candlestick patterns, right? So now you know how to
+read candlestick pattern, you even know how to combine them, how do you not trade candlestick patterns? Because this is a mistake, right? I see many new traders make. Because you know as I've said, right? Earlier, you recall that I
+said if the candle is green, it means bullish, if the candle is red, it means bearish, right? The price is close lower. So what traders will do is
+that they'll look at a chart, and they find a series of green
+candles, and they go along. For example, they see over here, wow mannequin, is green over here, bullish bullish, let me buy, right, so bullish they go long,
+and bam, market reverse. Similarly they look at the chart, oh it's so bearish, right? Red candle, red candle
+Rayner says, you know, sellers are in control, I should go long, bam, market reverse, right? Or if they look at, you
+know, this green candle, oh, you know, rejection of... Oh, rejection of lower
+prices this candle, right? Let me go long. Bam, market reverse. What's going on? Why is that so? So, I'll explain why, shortly, but first, right? How... The message I'm trying to
+bring over here is that you don't wanna trade candlestick
+patterns in isolation. What is isolation? It means, right? You don't want a trade
+candlestick patterns by in itself. Just because the candlestick is green, it doesn't mean you go long, just because it's red,
+doesn't mean you go short. That's what I mean by isolation. So don't trade candlestick
+patterns in this manner. Okay, so just a quick recap, right? candlestick charts, it
+can be combined, right? As I've shared with you earlier. And also, you don't wanna trade candlestick patterns in isolation. So now, you might be wondering, Okay Rayner, so how should I trade candlestick patterns, right? So let's talk about that. So how should you trade
+candlestick patterns? I would like to introduce to you something what I call the TAE framework. The TAE TAE framework, alright? So what is TAE? TAE stands for Trend, right? A is Area of value, and E stands for Entry trigger. Okay, So when you wanna trade
+candlestick patterns, right? Remember these three things? The trend, the area of
+value, and the entry trigger. So now, before I can you
+know dive into this framework and this methodology, right? I need to explain to you
+what is entry trigger, okay? So, to do so, right? I would say candlestick
+patterns are very useful and powerful entry trigger into a trade. So before we can go into
+this framework, right? Let me share with you, right? Five powerful candlestick patterns, right? They can serve as an entry trigger. And once we've learned that right, we can look at this framework and see how we can actually
+find high probability trading setups in the market, okay? So moving on, the first
+candlestick pattern that I want you to know
+is the engulfing pattern. So the engulfing pattern, right? This is the so called the
+theory behind it, right? So you can see that this
+green candle over here is what we call the
+bullish engulfing pattern. Why is that? Because if you look at it, right? The body of the green candle which is the... From here in the open and the close, it has engulfed the body
+of the previous candle. So this is the previous candle,
+let's call it number one, and this number two, right? You can see that the engulfing candle, bullish engulfing candle has actually covered the entire
+body of the first candle. So this is why we call it the
+bullish engulfing pattern, because the meaning behind it is that if you look at the charts, right? First, candle sellers are in control. They open over here and
+it close near the loss. On a second candle, the
+buyers are somehow on steroids like (makes noise with mouth) they're ready on steroids
+trying to open near the lows, and it finally push
+price up all the way up near the highs over here. They are freaking on steroids, right? This is a open and this is the close. So this is a sign of strength, right? They see, it shows you that the buyers have reversed all the
+selling pressure and more. So this is why it's called a bullish engulfing pattern, right? Firstly, it engulfed the
+body of the previous candle, and it's a sign of strength as a buyers have pushed price higher and even closing above the highs of the previous candle. The other pattern is what we call the bearish engulfing patterns. Just the opposite, right? You can see that the first
+candle over here is bullish, buyers are in control, open
+here and closing near the highs. But the mix candle sellers took charge and smash the price lower, right? They open near the highs as well, but they took charge and
+finally push price lower and closing near the lows over here. So this is a bearish engulfing pattern telling you that you know,
+sellers are in control, okay? So this is the first pattern that I wanna share with
+you, the engulfing pattern. And it's very useful to identify you know, market reversals. The next one. Hammer and shooting star. Alright, so let's have
+a look at the hammer. So the hammer is something
+that you might be familiar with because you saw earlier, right? The earlier examples. So the hammer is a bullish reversal, because it's actually showing you price rejection in the market. In fact, it's rejection of lower prices. If you look at this, right? The price open here. And at one point in time, right? The sellers when actually in control, pushing price lower near
+the lows of this session, near the lows of this session. And then the buyers came into charts, hey hey, this is enough
+man, I'm coming in, right? They push price all the way up higher, and finally closing near the highs, right? So this is a sign of strength, right? Rejection of lower prices. So this is what a hammer means. On the other hand, right? The shooting star is
+just the opposite, right? It's showing you rejection
+of higher prices. If you look at this, right? The price open here, buyers took charge, push the price up higher. But then hey, you know,
+sellers suddenly came in and push the price down, maybe you know, they think that the price is too high, you know, it can't go
+any higher, they sell, they short the market, and
+a market collapse lower, finally closing near the lows. So this is a rejection
+of higher prices, right? These two patterns again are used right? To help you identify market reversals. Dragonfly and a Gravestone Doji, right? Sounds a handful but really the method is very similar to the
+hammer and shooting star. The only difference, right? Is that now this Doji. Doji simply means, right? A indecision in the markets. But for Dragonfly and Gravestone Doji, it's a sign of price rejection. Because if you look at it, right? It's actually very similar
+to the hammer and shooting that you've seen earlier, right? Let me just go back a little
+bit, hammer, shooting star. Dragonfly Doji, Gravestone Doji. So now let me ask you. What is the difference between
+the hammer and shooting star? And the Dragonfly and Gravestone Doji? If you think about this, right? The only difference is the
+Doji doesn't have a body, there is no body, right? What it just shows you is
+just the price rejection. So this component over here is the rejection of lower prices. this component over here is
+the rejection of higher prices. So if you think about this, right? Even though the price is open
+and close at the same level, it doesn't mean that
+the market is undecided, because the market has
+actually till a 10, right? Because at one point, the
+sellers were in control, pushing price down lower, And then the buyers came in, right? And took charge and finally
+push up all the way higher and closing near where
+it open, exact level. So this is a sign of strength, rejection of high.... Rejection of lower prices. And this was just the opposite, right? Price open at this level, buyers took charge, push
+the price up higher, and then seller smash
+the price down lower, closing at the same level. Okay, so this is a
+rejection of lower prices, rejection of higher prices. Moving on, right? Morning and evening star. Red star, let's look at the star. So this is a morning star, so you can see that
+this is somewhat similar to the engulfing pattern, but
+with a slight variation to it. First candle, sellers are in control. Open over here and closing near the lows. Second candle, which is
+this Doji looking candle, it's indecision, right? Because the market opened
+and closed at the same level. Because if you read this
+a candlestick pattern, what is telling you, there
+is the open and close are at the same level. Market at one point in time, right? This was the highs of the session, and at one point in time, this
+is the lows of the session. so eventually, right? The highs and lows, the
+market actually know went back to do where it open, right? So it's telling it them, there is somewhat
+indecision in the markets. And then finally, right? The third candle price open, and push up all the way up higher and finally closing near the highs. So if you look at the price section of this candlestick pattern, right? if you think about this is
+like first candle sellers are in control, push the price lower. Second candle, buyers and sellers they're in equilibrium, cannot design or who gets the advantage. So they pretty much
+close at the same level. Third candle by and step in, right? And say hey, you know, I'm in charge. Boom, price close near the highs. So that's the meaning
+behind the morning star. It's a bullish reversal pattern. And the evening star is
+just the opposite, right? First candle, buyers are in control, closing near the highs. Second candle, indecision, right? It can decide whether you
+know, go up or go down. So that's why they close at
+the same level where they open. On this candle over here, opening close is at the same level. And third candle, morning star, right? Sorry, bears come in and push price lower closing near the lows. So this is what we call an evening star, a bearish reversal pattern. And finally Tweezer Top and Bottom, right? So a Tweezer Top, right? Is this one over here, okay? So this actually a Tweezer Bottom. So let's talk about Tweezer Bottom first. Tweezer Bottom basically, right? I'll say it's quite a powerful pattern because it's actually
+showing you, alright? Rejection of lower
+prices two times, right? first rejection, second rejection, right? So if you look at the price section again, price open over here. At one point in time, right? The sellers came down all
+the way down lower, right? and buyer stepped in, push
+price higher and closing here. Then, the next candle, the
+price open at this level, sellers try to push price
+lower once again, right? Near the lows where it
+did previously over here. Couldn't exceed the lows, just
+couldn't push price lower. Then the buyers stepped in
+and finally closing the highs. So this is a sign of strength, right? Rejection of lower prices. In fact, you rejected
+the prices twice, right? So this is a quite a
+strong pattern, right? Shows you two times the price rejection. And on the other hand, right? This is a Tweezer Top, right? You can see that over here, price open over here and closed here. At one point in time, it was
+at the highs of this session before the sellers did
+push price quite a bit, finally closing near this middle
+of the range of the candle. then the next candle, the price open here, and the buyers quickly took charge. God, rejected at the same level or around the same level again before the sellers come
+in, push the price lower, and finally closing near the low. So again, two times the price rejection. Rejection of higher prices. So this is a bearish reversal pattern. So now that you've understand, right? The five powerful candlestick patterns, how does this fit into
+the TAE framework, right? Remember the TAE, right? Trend, Area of value,
+and the Entry trigger. So now we have really settle
+the entry trigger portion because the reversal patterns
+that you have seen earlier, those are entry triggers that you can use to enter the trade. But before you, you
+know, you trade it right? Remember we said, right? Don't trade it in isolation. This means that we have
+to use other factors or other market conditions, right? To look for, before we
+wait for our entry trigger. And the conditions that we
+look for is the TAE framework, the trend in area of value. And finally the entry trigger. So firstly, right? The trend. So what we are looking for is that, if the price is above the 200MA, we will have a long buyers, this mean that we wanna be a
+buyer in this market condition. If the price is below the 200MA, then we'll have a short buyers. This means that we will only
+be looking too short, right? So understand that when
+I define the trend, it doesn't mean that
+just because the price is above the 200 period moving average, it doesn't mean you go long immediately, no no no, this is just to give you buyers, a permission that hey, you know, now it's time to be buying, now it's time to be looking
+for buying opportunities, Okay, so now that we
+have defined the trend, a second thing we wanna look
+for is area of value, right? You wanna get a trade
+from an area of value. When you go to a supermarket, you don't be buying apples, right? When they're selling three apples for $30. You wanna be buying apples
+at three for a dollar, three for $2, right? Getting value out of it, and
+is the same for trading, right? When you wanna buy, trade
+from an area of value. So an area of value could be stuff like
+supporting and resistance, moving average, trendline channels, etc. So I'm just gonna give you a few examples over here, area of value. And the third thing is where we look for the entry trigger to enter the trade. Like for example, the candlestick patterns
+you've seen earlier, engulfing pattern, Tweezer Tops and Bottoms, you know, and etc. Okay, so now using this framework, we can then formulate
+trading strategies, right? To profit in bull and bear markets. So remember the first
+thing we are looking for? The trend, right? If it's an uptrend we
+will only look to buy, and we'll buy at either area of support, moving average or upward trend line. And then we look for an
+entry trigger, right? The entry trigger would be
+a bullish reversal pattern like a hammer, a bullish
+engulfing pattern, right? A Dragonfly Doji and etc. Does it make sense? Okay, so now let's have
+a look at a few examples to kind of you know bringing
+this concept together. Bring all these concepts together. Example one. So we can see over here, right? I don't have the 200MA
+on the chart, right? But needless to say, the
+trend is down, right? Because you can see that the market is moving from up to down. So it's a downtrend. Then we saw that you know, the price came into this
+area of resistance, right? The way, the price got rejected once, twice, and at third time. And at time over here, you
+got this entry trigger. So number one, you look, right? You have the trend. Where is the trend? The trend is down. Number two, do you have the area of value? Yes you do, right? This is the area of value, right? At resistance, right? And number three. Do you have your entry trigger? Let's call it E, entry trigger. Yes you do have, right? This is a shooting star,
+rejection of higher prices. So can you see that now, you're not trading candlestick
+patterns in isolation? Now, you're trading candlestick patterns in the context of the market. Meaning you're trading
+candlestick patterns, right? Based on you know, market
+structure based on the trend, this actually increased the probability of your trade working out. So you can see that over here, right? Shooting star occurred at
+resistance in a downtrend, okay? And the market did
+continue slightly lower. So one thing to point out is that the examples I showed you, right? Are all pretty much winning trades, but in reality, right? You won't get all winning trades. You will probably get, you know? A 50% winners, 50% losers. Again, the reason why
+I share winning trade is because it's easier to
+illustrate the concept. But again those chat or rather, the chats you are seeing right now, this are cherry-pick I admit, right? To illustrate the point
+I'm trying to make a cross. But in a real world of trading, right? You won't have 100% winners. Somewhere along 50%, 55% winners. So this is something that you must a kind of
+set and embrace, okay? So this is the first example. Second example, right? What is the trend? Number one, what is the trend? Trend is well down, right? Down trend, or I can see that
+the prices coming down lower. Number two, where is the area of value? This time around the area of
+value is a moving average. This is the 50 period
+moving average, right? Is acting as a dynamic resistance. Number three, what is your entry trigger? This time around, we have this
+a bearish engulfing pattern. I noticed this over here. Market closed higher, second candle smash lower closing near the low. So this is what we call a
+bearish engulfing pattern, right? So we've three things number one, trend, area of value and entry trigger,
+and we can go a short now, having our stops above this high is somewhere here, right? And the market to see if the
+market can continue lower. So now you can see that hey, you know we're all trading with something that kind of makes sense, right? Based on what the market is telling you, we're not just trading these
+patterns blindly in isolation. Example three. Alright, look at this, right? Ask yourself again, what is the trend? Number one, what is the trend. Well, uptrend, right? Series of higher highs and higher lows. If you can see this, right? You just pull out your 200MA, right? And chances are, this one, the price will be above the 200MA. So anyway, the trend is up. Second thing, area of value. Do we have an area of value to trade from? Well seems like it, right? Because the price has been
+respecting the 50MA here, here, here, and here,
+okay? So number three. Entry trigger, do we
+have an entry trigger? Well, seems like it, right? We have a bullish engulfing
+pattern over here. A sign of reversal, rejection
+or rejection of lower prices. Right, price closed higher
+engulfing the first candle. Here as well, price open
+and then close higher above the first candle, another
+bullish engulfing pattern. So this is a bullish reversal pattern that you can go long, right? Not a bullish reversal
+pattern then you can go long. And again, we are not going long just because we see a
+bullish reversal pattern, we go long because it's in an uptrend from an area of value, alright? Let's have a look at another example. This time around, right? What is the trend, again? What is the trend? Well, look, it's an uptrend. Number two, area of value. Where is it, right? If you look at the area of value, we have this actually,
+this trend line support. So this time round it's not... It's not a moving average
+or support, right? It's a trend line, upward trend line. So you can see that over here. In fact if you look closely, this over here, right? You can actually plot a level over here. It's what we call a previous
+support that act as resistance. This one, and on top of it, you have the confluence of a trend line. So your area of value now is
+there are two things, right? I'll just call it times two. One is the trend line,
+upward trend line support, and the other one is
+the previous resistance I can support, right? So this is strong area of value. The third thing, what do we have? Bullish engulfing pattern, right? We have this, right? So this is your entry trigger. Again the TAE framework
+is made like uptrend, area of value, entry trigger, right? This is bullish engulfing. It's a bullish reversal pattern, Okay? Another example, right? I really want you to hammer
+in this concept, right? So once you can apply it, right? I would say that you know,
+you can start finding, right? much higher probability trading setups, instead of you know, just
+blindly trading these patterns. So again, number one, what is the trend? Well, down trend, right? Number two, area of value. What is the area of value? This one over here, right? Resistance, previous support, acting as resistance, resistance. Okay, number three. What is the entry trigger? I think we've got something
+called the Tweezer Top, right? As you can see that the price rejected the highs over here, one time. Then it rejected here
+a second time, right? And finally closing near the low. So this is a Tweezer Top
+bearish reversal pattern. Traders can look to go
+short and stop-loss, right? I typically set it a
+distance away from the highs. I don't wanna set it immediately
+directly above the highs, because sometimes the market
+can just spike up higher, and then reverse lower. Alright, so usually I give it some buffer, put it somewhere here, right? If you notice, I've not talking
+about target profits yet because this entire course is
+about candlestick patterns. I don't wanna go into trade
+management and target profits, if not your run right
+for a few hours, right? But generally, right? If you are a swing trader, what you can do is to capture a swing. Look to take profits, right? Before the buying pressure comes in. So now you're looking to short. You wanna take profits, right? Before where buyers would
+step in and push price higher. So if you look at it, right? Where will buyers come in, right? Buyers chances are they
+will come in, right? At this area of support. So you might wanna take profits, right? Before this area of support, okay? So, say your stop-loss is here, your entry is somewhere here, right? And your target, right? Could be somewhere here,
+before the area of support. So TP, E for entry and S
+is for a stop loss, right? Stop-loss, entry, target profit. So this is something like you know, how we can go about creating
+this particular market, right? So, this is for swing trading. For position trading, what you can do is just
+trail your stop-loss or I can use a moving average, like a 20-period moving average
+to trail your stop-loss, if the price closes above
+the 20MA, you exit the trade. Or in this case, right? If the price breaks and close above the previous candle high,
+you exit the trade as well. So in this case, right? The candle did... This candle over here break and close above this previous candle high,
+so you exit somewhere here. So depending where you capture
+your swing or write a trend, your trade management will
+differ accordingly, Okay? So but it's a video for another time. But just to give you a brief introduction into you know, trade management and exits. Example six, right? Let's have a look again, right? So again, the TAE framework. Number one, what is the trend? Tell me, write the trends down. Number two, do we have an area of value where we can trade from, right? Seems like the market is
+respecting this 50MA, alright? And then 13. Do we have a valid entry
+trigger to trade from? Oh yes, we have an evening star, right? Price closed higher, indecision candle, and then smash lower
+reverse in the other lows. So now if the trend
+downtrend, area of value 50MA, and entry trigger is this evening star bearish reversal pattern, okay? One final example to really hammer on my (makes noise with mouth). The concepts that you've learned today. Number one, what is the trend? The trend is downtrend, okay? Number two. Are we trading from an area of value? Yes we are, previous support,
+I guess resistance, okay. Number three, do we have a
+valid entry trigger to go short? Hey, what is this? This looks like an evening star, alright? So evening star, right? Market closed higher, second candles are more
+of a indecision candle, and entered candle, market closed lower. Alright, So yes we have all
+this three criteria are met. So one thing to point out right, is that earlier, you've seen that the... I've shared with you the different reversal
+candlestick patterns. And if you notice, right? The ethnic style looks slightly different from what I shared earlier. What I said earlier if you recall this, middle candle shows a Doji where the price opening close
+at the same level, right? Where is this one over here, there's actually a slight body where the price did close higher slightly. And this is important because what I share with you earlier the so-called
+textbook patterns, right? There are always variations
+to it in the live market. So this is why it's so important to understand the candlestick patterns, not by memorizing patterns, right? But understanding, right? What each candle mean,
+by looking at the wick, the body, and where did the
+body close relative to the wick. So this is why I keep
+hammering that point earlier, the three point, the body, the wick, and where the price close, right? For the body relative to the wick, okay? So because in the real world of trading, you won't get this
+textbook examples, right? You won't get, you
+know, the open and close at this exact same price level, sometimes is gonna be
+a slightly higher open, sometimes is gonna be
+a slightly lower close, and stuff like that. And you could understand, right? Nuances and variations that
+can come with it, right? Same for that, you know,
+Tweezer Tops and Bottoms. If you see earlier the
+Tweezer Tops, right? That textbook example I shed. The highs, right? Were at that exact same level. But for this example, this
+one the second candle, the highs actually
+exceeded the first candle. Again, there are always variations to it. So if you're the type
+of trader that you know, die die you know, memorize the patterns, then you're gonna have a really hard time, because the market will not give you the exact textbook setup. It's always comes in all
+variations slight nuances and changes along. So you have to be prepared, and you know, really know how to read
+candlestick patterns. So that's why we spend some time, right? Talking about reading candlestick patterns in the earlier part of the video. Okay, so with that said, let's see. Okay, we've covered this, alright. Let's do a quick recap shall we? What we've learned? So far we've spoken about
+the TAE framework, right? The trend area of value
+and entry trigger, right? You look for these three things, right? You can't find
+high-probability trading setups in bull markets and bear markets. There is spoke about
+the candlestick patterns that you might wanna pay attention
+to the engulfing pattern, the hammer, shooting star,
+Doji, Tweezer Tops and Bottoms, and morning and evening star. Okay, So now, right? That's pretty much what we have covered. So also give me a moment let me check... So yep, that's a recap, and really if you want to learn more, Okay, if you wanna learn
+more about what I do, what I recommend is you know, you can go down to my website,
+tradingwithrayner.com. Okay, if you can't find
+it, this is it, right? You can go down to my website
+tradingwithrayner.com. Over here, the link, right? And if you wanna learn
+more about the strategies and techniques that I
+used to trade the markets, go and download these two
+free trading guides, okay? The link I'll just... So over here, just go down to my website, click this blue button. This one will share with you on techniques on how to write massive
+trends in the market. Remember, we didn't have
+time to talk about you know, trailing stop loss and exit. So this book over here will talk about how you can go about writing
+trends in the market. For price action trading, right? The ultimate guide to
+price action trading, this one will share with you on how you can better read the markets and better time your entries and exits. Pretty much similar to what
+you have learned today, but in a more in-depth manner. So go to my website and download
+these two trading guides. Click this blue button and I'll send it to your
+email address for free. Okay, so with that said, I've come to the end of this presentation. I hope you've enjoyed it. And if you really do, please
+alright, hit the like button, smash it bam bam bam bam, right? And subscribe to my youtube
+channel so you always be updated whenever I publish content like this. And finally any questions or feedback, let me know below and
+I'll do my best to help. So with that said, right? I hope you got value out
+of this presentation. I wish you good luck and good trading, and I'll talk to you soon.

@@ -1,0 +1,60 @@
+{
+  "name": "Technical Indicators",
+  "version": 1,
+  "indicators": {
+    "EMA": {
+      "purpose": "Trend smoothing",
+      "rules": [
+        "Specify periods before testing",
+        "Avoid treating crossovers as standalone signals"
+      ]
+    },
+    "RSI": {
+      "purpose": "Momentum oscillator",
+      "rules": [
+        "Interpret in trend context",
+        "Overbought does not automatically mean sell",
+        "Oversold does not automatically mean buy"
+      ]
+    },
+    "MACD": {
+      "purpose": "Trend and momentum comparison",
+      "rules": [
+        "Use confirmed bars",
+        "Test parameters out of sample"
+      ]
+    },
+    "VWAP": {
+      "purpose": "Intraday volume-weighted reference",
+      "rules": [
+        "Reset at session boundary",
+        "Use correct session data"
+      ]
+    },
+    "ATR": {
+      "purpose": "Volatility measurement",
+      "rules": [
+        "Can inform stop distance",
+        "Does not predict direction"
+      ]
+    },
+    "Supertrend": {
+      "purpose": "Volatility-adjusted trend indicator",
+      "rules": [
+        "Test lag and whipsaws"
+      ]
+    },
+    "Bollinger_Bands": {
+      "purpose": "Volatility envelope",
+      "rules": [
+        "Band touches are not automatic reversal signals"
+      ]
+    },
+    "Volume": {
+      "purpose": "Participation context",
+      "rules": [
+        "Compare with time-of-day baseline where possible"
+      ]
+    }
+  }
+}

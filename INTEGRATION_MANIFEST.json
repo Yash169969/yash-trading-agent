@@ -1,0 +1,14 @@
+{
+  "project": "NSE AI Intraday Trading Agent \u2014 Integrated Knowledge Edition",
+  "main_project_source": "COMPLETE_PROFESSIONAL_NSE_AI_INTRADAY_TRADING_SYSTEM (1).zip",
+  "knowledge_archive_source": "Trading_All_3_Archives_Combined_FINAL.zip",
+  "preserved_main_project_files": 105,
+  "integrated_transcripts": 29,
+  "unique_video_research_cards": 40,
+  "handbook_chapters": 30,
+  "indexed_source_documents": 104,
+  "execution_mode": "PAPER_ONLY",
+  "live_order_placement_implemented": false,
+  "upstox_adapter_status": "request-specification scaffold; authenticated live streaming and order execution not implemented",
+  "profitability_verified": false
+}

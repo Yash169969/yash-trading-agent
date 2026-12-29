@@ -1,0 +1,7 @@
+﻿source,claim_or_data,url,verification_status
+NSE live equity market,"Primary exchange market snapshot, intraday 29-Dec-2026 12:45:47 IST",https://www.nseindia.com/market-data/live-equity-market,Scraped; timestamp captured
+RBI MPC statement 4-Dec-2026,"Repo, growth/inflation projections and policy rationale",https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116,Scraped official press release
+MoSPI CPI,"November 2026 provisional CPI 6.17%, CFPI 9.04%",https://www.mospi.gov.in/themes/product/9-consumer-price-index-cpi,Scraped official MoSPI page
+SEBI FY22-FY24 F&O study,93% individual traders incurred losses; aggregate >₹1.8 lakh crore,https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html,Search result and official press release
+Technical trading rule research,Out-of-sample results and transaction-cost sensitivity,https://link.springer.com/article/10.1007/s11408-023-00433-2,Search result; scrape returned HTTP 503
+SEBI FY25-FY26 study,Follow-up study located; content not fully inspected,https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf,Search excerpt only; PDF retrieval failed

@@ -1,0 +1,7 @@
+﻿indicator,value,period,source,note
+RBI policy repo rate,6.00%,MPC decision 4 Dec 2026,https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116,Raised 50 bps; calibrated tightening stance retained.
+RBI FY2026-27 real GDP projection,7.5%,Dec 2026 MPC projection,https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116,"Q3 7.5%, Q4 7.1%; projections, not realised data."
+India CPI inflation,6.17%,Nov 2026 provisional,https://www.mospi.gov.in/themes/product/9-consumer-price-index-cpi,MoSPI release; above 6% upper tolerance line cited in RBI December statement.
+India consumer food inflation,9.04%,Nov 2026 provisional,https://www.mospi.gov.in/themes/product/9-consumer-price-index-cpi,MoSPI CFPI year-on-year.
+SEBI individual F&O traders making losses,93%,FY22-FY24 study published 23 Sep 2024,https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html,SEBI reports aggregate losses exceeded ₹1.8 lakh crore over three years.
+SEBI newer FY25-FY26 research,Further study located,Aug 2026,https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf,"Search-indexed excerpt indicates combined FY22-FY26 aggregate net losses about ₹3.85 lakh crore; PDF fetch was blocked, so this figure is not used in calculations or core conclusions."

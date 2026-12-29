@@ -1,0 +1,21 @@
+{
+  "name": "Market Structure",
+  "version": 1,
+  "concepts": [
+    "higher_high",
+    "higher_low",
+    "lower_high",
+    "lower_low",
+    "swing_high",
+    "swing_low",
+    "trend",
+    "range",
+    "transition"
+  ],
+  "rules": [
+    "Define swing confirmation using fixed left/right bars",
+    "Use only information available at decision time",
+    "Classify trend and range separately",
+    "Track false structure breaks"
+  ]
+}
