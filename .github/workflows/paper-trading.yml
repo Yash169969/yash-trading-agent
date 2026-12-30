@@ -2,8 +2,6 @@ name: Upstox Paper Trading
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
   schedule:
     # GitHub Actions cron is UTC. India is UTC+05:30.
     # Weekdays: 09:30, then every 15 minutes through 15:30 IST.
