@@ -1,4 +1,4 @@
-name: Upstox Paper Trading
+name: Upstox NSE Paper Signal Scanner
 
 on:
   workflow_dispatch:
@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  paper-trading:
+  paper-signal-scan:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -26,14 +26,6 @@ jobs:
     steps:
       - name: Checkout project
         uses: actions/checkout@v4
-
-      - name: Restore persistent paper ledger cache
-        uses: actions/cache@v4
-        with:
-          path: data/
-          key: paper-ledger-${{ github.run_id }}
-          restore-keys: |
-            paper-ledger-
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -46,10 +38,10 @@ jobs:
       - name: Run automated tests
         run: python -m unittest discover -s tests -v
 
-      - name: Run authenticated Upstox paper scan
+      - name: Run authenticated Upstox paper signal scan
         run: python main.py
 
-      - name: Save paper-trading dashboard
+      - name: Save paper signal dashboard
         if: always()
         uses: actions/upload-artifact@v4
         with:
