@@ -3,7 +3,7 @@ name: Upstox Paper Trading
 on:
   workflow_dispatch:
   schedule:
-    # GitHub Actions cron is UTC. India is UTC+05:30.
+    # GitHub cron uses UTC; India is UTC+05:30.
     # Weekdays: 09:30, then every 15 minutes through 15:30 IST.
     - cron: "0,15,30,45 4-9 * * 1-5"
     - cron: "0 10 * * 1-5"
@@ -19,10 +19,21 @@ jobs:
   paper-trading:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
+      UPSTOX_INSTRUMENT_KEYS: ${{ vars.UPSTOX_INSTRUMENT_KEYS }}
 
     steps:
       - name: Checkout project
         uses: actions/checkout@v4
+
+      - name: Restore persistent paper ledger cache
+        uses: actions/cache@v4
+        with:
+          path: data/
+          key: paper-ledger-${{ github.run_id }}
+          restore-keys: |
+            paper-ledger-
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -35,16 +46,16 @@ jobs:
       - name: Run automated tests
         run: python -m unittest discover -s tests -v
 
-      - name: Run paper trading
-        env:
-          UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
+      - name: Run authenticated Upstox paper scan
         run: python main.py
 
-      - name: Save paper-trading output
+      - name: Save paper-trading dashboard
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: paper-trading-output
-          path: paper_trades.csv
-          if-no-files-found: ignore
+          name: upstox-paper-dashboard-${{ github.run_number }}
+          path: |
+            paper_trades.csv
+            paper_dashboard.md
+          if-no-files-found: warn
           retention-days: 30
