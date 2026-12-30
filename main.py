@@ -1,4 +1,5 @@
 import json
+import os
 from pathlib import Path
 
 from agent.decision_engine import evaluate_symbol
@@ -30,12 +31,24 @@ def load_config():
 def main():
     print("=" * 64)
     print("NSE AI INTRADAY — AI-ASSISTED PAPER-TRADING FOUNDATION")
-    print("MODE: PAPER ONLY | SYNTHETIC SMOKE TEST | NO BROKER ORDERS")
+    print("MODE: PAPER ONLY | NO BROKER ORDERS")
     print("=" * 64)
 
     config = load_config()
     if config.get("paper_only") is not True:
         raise RuntimeError("Safety stop: paper_only must remain true.")
+
+    # Scheduled jobs must never silently create fake trades. The current
+    # executable pipeline still imports synthetic demo candles, not Upstox
+    # market data, so scheduled execution is deliberately blocked until a
+    # verified read-only Upstox feed is implemented.
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule":
+        raise RuntimeError(
+            "Scheduled run blocked safely: this repository's main.py still "
+            "uses synthetic demo candles. No paper trades were generated. "
+            "Implement and validate the read-only Upstox market-data adapter "
+            "before enabling scheduled trading runs."
+        )
 
     print(f"Virtual capital: Rs. {config['starting_capital']:.2f}")
     print(f"Maximum risk/trade: Rs. {config['max_risk_per_trade']:.2f}")
