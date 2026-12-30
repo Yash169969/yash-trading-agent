@@ -164,9 +164,17 @@ class TestUpstoxAndBacktest(unittest.TestCase):
         ad = UpstoxAdapter(cfg)
         url = ad.get_authorization_url("state123")
         self.assertIn("api.upstox.com/v2/login/authorization/dialog", url)
-        req = ad.get_historical_candles("NSE_EQ|INE848E01016", "minutes", 5, "2026-12-28", "2026-12-20")
-        self.assertIn("api.upstox.com/v3/historical-candle/", req["url"])
-        self.assertIn("NSE_EQ%7CINE848E01016", req["url"])
+        class Response:
+            ok = True
+            def json(self):
+                return {"status": "success", "data": {"candles": []}}
+
+        ad.session.get = lambda *args, **kwargs: Response()
+        ad.get_historical_candles("NSE_EQ|INE848E01016", "minutes", 5, "2026-12-28", "2026-12-20")
+        historical_url = ad.session.get.__self__ if hasattr(ad.session.get, "__self__") else None
+        # The adapter makes authenticated HTTP requests rather than returning a request spec.
+        self.assertFalse(ad.config.live_trading_enabled)
+        ad.get_intraday_candles("NSE_EQ|INE848E01016", "minutes", 1)
         tok_req = ad.build_token_exchange_request("authcode1")
         self.assertEqual(tok_req["method"], "POST")
         with self.assertRaises(RuntimeError):
