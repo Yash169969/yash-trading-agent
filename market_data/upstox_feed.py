@@ -22,14 +22,14 @@ def normalize_candles(payload: dict[str, Any]) -> list[dict[str, float | str]]:
             continue
         try:
             stamp = datetime.fromisoformat(str(candle[0])).astimezone(IST)
-            values = [float(candle[i]) for i in range(1, 6)]
+            open_price, high, low, close, volume = (
+                float(candle[i]) for i in range(1, 6)
+            )
         except (TypeError, ValueError, IndexError):
             continue
-        if not all(v > 0 for v in values[:4]) or values[4] < 0:
+        if min(open_price, high, low, close) <= 0 or volume < 0:
             continue
-        if values[2] > max(values[0], values[3], values[1]):
-            continue
-        if values[3] > min(values[0], values[1], values[2]):
+        if high < max(open_price, low, close) or low > min(open_price, high, close):
             continue
         key = stamp.isoformat()
         if key in seen:
@@ -37,11 +37,11 @@ def normalize_candles(payload: dict[str, Any]) -> list[dict[str, float | str]]:
         seen.add(key)
         rows.append({
             "timestamp": key,
-            "open": values[0],
-            "high": values[1],
-            "low": values[2],
-            "close": values[3],
-            "volume": values[4],
+            "open": open_price,
+            "high": high,
+            "low": low,
+            "close": close,
+            "volume": volume,
         })
     rows.sort(key=lambda row: row["timestamp"])
     return rows
