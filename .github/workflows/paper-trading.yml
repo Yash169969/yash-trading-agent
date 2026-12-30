@@ -1,17 +1,26 @@
-
 name: Upstox Paper Trading
 
 on:
   workflow_dispatch:
   push:
     branches: [main]
+  schedule:
+    # GitHub Actions cron is UTC. India is UTC+05:30.
+    # Weekdays: 09:30, then every 15 minutes through 15:30 IST.
+    - cron: "0,15,30,45 4-9 * * 1-5"
+    - cron: "0 10 * * 1-5"
 
 permissions:
   contents: read
 
+concurrency:
+  group: upstox-paper-trading
+  cancel-in-progress: false
+
 jobs:
   paper-trading:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout project
