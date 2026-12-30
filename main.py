@@ -209,5 +209,10 @@ if __name__ == "__main__":
     try:
         sys.exit(main())
     except Exception as exc:
+        failure_time = datetime.now(IST).isoformat(timespec="seconds")
+        try:
+            write_outputs([], f"FAILED_CLOSED: {exc}", failure_time, "No verified market data")
+        except Exception:
+            pass
         print(f"TRADING SCAN FAILED CLOSED: {exc}", file=sys.stderr)
         raise
